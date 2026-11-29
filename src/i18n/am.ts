@@ -3,7 +3,7 @@ import { amMore } from './am-more';
 import { amSheikh } from './am-sheikh';
 
 const amCore = {
-  appName: 'ሩቅያቲ',
+  appName: 'ሩቅየቲ',
   tagline: 'ከቁርኣንና ከትክክለኛው ሱና የራስ ሩቅያ',
   navHome: 'መነሻ', navLibrary: 'ቤተ-መጻሕፍት', navTracker: 'እድገት', navSettings: 'ቅንብሮች',
   back: 'ተመለስ', next: 'ቀጣይ', done: 'ተጠናቋል', close: 'ዝጋ', tryAgain: 'እንደገና ይሞክሩ', continue: 'ቀጥል',

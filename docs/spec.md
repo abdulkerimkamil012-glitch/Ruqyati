@@ -1,4 +1,4 @@
-# spec.md: Ruqyati · رقيتي · ሩቅያቲ
+# spec.md: Ruqyati · رقيتي · ሩቅየቲ
 
 > Playbook #02 · v1 · 22 Nov 2026 · Owner: Abdulkerim
 > Content brain: `ruqyah-content.md` · Idea: `idea.md`

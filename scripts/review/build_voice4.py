@@ -167,8 +167,8 @@ for gt, qs in QUESTIONS:
     for q in qs:
         qn += 1
         qhtml.append(f'<div class="qrow"><span class="qn">{qn}</span><div style="font-size:10.5pt">{e(q)}</div></div>')
-out.append('<section class="part"><h2>ጥያቄዎች 🎙️</h2><p style="font-size:10pt">በሚመችዎ ጊዜ፣ በድምጽ መልዕክት የጥያቄውን ቁጥር ብቻ ጠቅሰው ቢመልሱልኝ በቂ ነው (ለምሳሌ፦ «ጥያቄ 11፦ …» ወይም «ንጥል 25፦ …»)። ጀዛኩሙላሁ ኸይረን።</p>'
+out.append('<section class="part"><h2>ጥያቄዎች 🎙️</h2><p style="font-size:10pt">በድምጽ መልዕክት የጥያቄውን ቁጥር ብቻ ጠቅሰው ቢመልሱልኝ በቂ ነው (ለምሳሌ፦ «ጥያቄ 11፦ …» ወይም «ንጥል 25፦ …»)። ጀዛኩሙላሁ ኸይረን።</p>'
            + ''.join(qhtml) + '</section>')
-css = CSS.replace('Ruqyati · ሩቅያቲ · رقيتي — Scholar review pack', 'ሩቅያቲ — ለተከበሩ ኡስታዝ') + '.qrow{padding:2.2mm 0}'
+css = CSS.replace('Ruqyati · ሩቅያቲ · رقيتي — Scholar review pack', 'ሩቅየቲ — ለተከበሩ ኡስታዝ') + '.qrow{padding:2.2mm 0}'
 open('/home/claude/review/voice4.html', 'w').write(f'<!doctype html><html lang="am"><head><meta charset="utf-8"><style>{css}</style></head><body>{"".join(out)}</body></html>')
 print('ok', n, 'items', qn, 'questions')
