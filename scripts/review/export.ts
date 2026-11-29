@@ -1,10 +1,11 @@
 import { ROUTINES } from '/home/claude/ruqyati/src/content/routines';
 import { DUAS } from '/home/claude/ruqyati/src/content/duas';
+import { DUA_AM_PRON } from '/home/claude/ruqyati/src/content/duas-am';
 import { QURAN } from '/home/claude/ruqyati/src/content/quran';
 import { ARTICLES } from '/home/claude/ruqyati/src/content/articles';
 import { en } from '/home/claude/ruqyati/src/i18n/en';
 import { am } from '/home/claude/ruqyati/src/i18n/am';
 import { ar } from '/home/claude/ruqyati/src/i18n/ar';
 import { writeFileSync } from 'node:fs';
-writeFileSync('/home/claude/review/data.json', JSON.stringify({ ROUTINES, DUAS, QURAN, ARTICLES, en, am, ar }));
+writeFileSync('/home/claude/review/data.json', JSON.stringify({ ROUTINES, DUAS, DUA_AM_PRON, QURAN, ARTICLES, en, am, ar }));
 console.log('ok');
