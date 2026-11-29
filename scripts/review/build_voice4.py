@@ -94,7 +94,7 @@ QUESTIONS = [
   'ሦስቱ ቁሎች፦ በሐዲሱ (ቡኻሪ 5017) ሦስቱም ተነበው እፍ ተብሎ ይታበሳል፤ ይህ ሙሉው 3 ጊዜ ይደገማል። መተግበሪያው ግን እያንዳንዱን ሱራ 3 ጊዜ አስነብቦ አንድ ጊዜ ያስብሳል። ትክክለኛው የትኛው ነው?',
   'እፍ ብሎ ማበስ (ነፍስ)፦ ከማንበብ በፊት፣ በመሃል ወይስ በኋላ? በምን ያህል ምራቅ? የማበሻው ቅደም ተከተል ምንድን ነው?',
   'እጅ በሚያመው ቦታ፦ ሐዲሱ (ሙስሊም 2202) «እጅህን» ይላል፤ መተግበሪያው «ቀኝ እጅ» ይላል። ይስተካከል?',
-  'የመደጋገሚያ ቁጥር፦ ሐዲሱ ቁጥር ባላስቀመጠባቸው ላይ (ፋቲሓ 3 ወይም 7፣ አንዳንድ ዱዓዎች 3) መተግበሪያው ቁጥር ይጠቁማል፤ ተጠቃሚውም ×1፣ ×3፣ ×7 ወይም ነጻ መምረጥ ይችላል። ይህ ትክክል ነው? ለእያንዳንዱ ስንት ጊዜ ይመክራሉ?',
+  'የመደጋገሚያ ቁጥር (ለእኔ በጣም አስፈላጊው ጥያቄ)፦ ከላይ ላሉት 55 ንጥሎች እያንዳንዱ የቁርኣን ክፍልና እያንዳንዱ ዚክር ስንት ጊዜ እንደሚባልና መቼ እንደሚባል (ጠዋት፣ ማታ፣ ከመተኛት በፊት፣ ሲያም) በንጥሉ ቁጥር እየጠቀሱ ቢነግሩኝ። ሐዲሱ ቁጥር ባላስቀመጠባቸው ላይ መተግበሪያው ቁጥር ይጠቁማል፤ ተጠቃሚውም ×1፣ ×3፣ ×7 ወይም ነጻ መምረጥ ይችላል። ይህ ትክክል ነው?',
   'የዱዓ ቃላትን ማስተካከል፦ የጅብሪልን ሩቅያና «አዑዙ ቢከሊማቲላሂት-ታማህ…» ለራስ በሚሆን ቃል መቀየር፣ ለሴት «አርቂኪ… የሽፊኪ» እና «ኡዒዙኪ» ማለት ይፈቀዳል?',
   'የተራዘመውና ሙሉው ሩቅያ ውስጥ ያሉት አንቀጾች (በተለይ ስለ ሙሳና ድግምተኞቹ፣ አል-ሙልክ 3–4፣ አል-ቀለም 51–52) በሩቅያ ማንበብ ይፈቀዳል? «የመምህራን ልምድ» ብሎ መለየቱ ትክክል ነው?',
   'የፍርሃት፣ የጭንቀትና የሌሊት መጪ ዱዓዎች (የፍርሃት ዱዓ፣ የጭንቀት ዱዓ፣ ከሌሊት መጪ ክፋት) እና «ከሰይጣን ንክኪ መጠበቅ» (በሶላት መክፈቻ የመጣ) በሩቅያ ውስጥ መጠቀሙ ትክክል ነው?',
@@ -144,7 +144,8 @@ def item(n, it):
     cls = 'l-s' if lab == S else 'l-e'
     return (f'<div class="card" style="padding:3mm 4.5mm;margin-bottom:3.5mm"><div class="top"><span class="num">{n}</span><span class="title" style="font-size:11pt">{head}</span>'
             f'<span class="chip {cls}">{lab}</span><span class="chip count">×{e(cnt)}</span></div>{body}'
-            f'<div class="ev" style="margin-bottom:0"><b>ምንጭ፦</b> {e(src)}</div></div>')
+            f'<div class="ev" style="margin-bottom:1.5mm"><b>ምንጭ፦</b> {e(src)}</div>'
+            f'<div class="ask">🎙️ ኡስታዝ፦ ይህ ስንት ጊዜ ይባላል? መቼ ይባላል? ትክክል ነው?</div></div>')
 
 
 letter = open('/home/claude/review/letter4_am.txt').read().strip()
@@ -167,8 +168,8 @@ for gt, qs in QUESTIONS:
     for q in qs:
         qn += 1
         qhtml.append(f'<div class="qrow"><span class="qn">{qn}</span><div style="font-size:10.5pt">{e(q)}</div></div>')
-out.append('<section class="part"><h2>ጥያቄዎች 🎙️</h2><p style="font-size:10pt">በድምጽ መልዕክት የጥያቄውን ቁጥር ብቻ ጠቅሰው ቢመልሱልኝ በቂ ነው (ለምሳሌ፦ «ጥያቄ 11፦ …» ወይም «ንጥል 25፦ …»)። ጀዛኩሙላሁ ኸይረን።</p>'
+out.append('<section class="part"><h2>ጥያቄዎች 🎙️</h2><p style="font-size:10pt">በድምጽ መልዕክት የጥያቄውን ቁጥር ብቻ ጠቅሰው ቢመልሱልኝ በቂ ነው (ለምሳሌ፦ «ንጥል 3፦ 7 ጊዜ፣ ጠዋትና ማታ» ወይም «ጥያቄ 11፦ …»)። ጀዛኩሙላሁ ኸይረን።</p>'
            + ''.join(qhtml) + '</section>')
-css = CSS.replace('Ruqyati · ሩቅያቲ · رقيتي — Scholar review pack', 'ሩቅየቲ — ለተከበሩ ኡስታዝ') + '.qrow{padding:2.2mm 0}'
+css = CSS.replace('Ruqyati · ሩቅያቲ · رقيتي — Scholar review pack', 'ሩቅየቲ — ለተከበሩ ኡስታዝ') + '.qrow{padding:2.2mm 0}.ask{font-size:9.5pt;font-weight:700;color:#1f6f9f;background:#eef7fc;border-radius:2mm;padding:1.6mm 3mm}'
 open('/home/claude/review/voice4.html', 'w').write(f'<!doctype html><html lang="am"><head><meta charset="utf-8"><style>{css}</style></head><body>{"".join(out)}</body></html>')
 print('ok', n, 'items', qn, 'questions')
