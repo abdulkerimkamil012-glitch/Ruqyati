@@ -12,8 +12,8 @@ export default defineConfig({
       registerType: 'prompt',
       includeAssets: ['fonts/hafs18.woff2', 'icon.svg'],
       manifest: {
-        name: 'Ruqyati · رقيتي',
-        short_name: 'Ruqyati',
+        name: 'ሩቅየቲ · رقيتي · Ruqyati',
+        short_name: 'ሩቅየቲ',
         description: 'Self-ruqyah from the Quran and authentic Sunnah — Amharic, Arabic, English.',
         theme_color: '#3A8FC0',
         background_color: '#F6FAFC',

@@ -16,3 +16,4 @@
 - 2026-11-28 · Sifted the أطباء الحرمين PDF and Al Bayan water article: 13 new passages, 9 authentic duas, 4 new routines (complete, fear, eye, water), grouped Home, "How the two sources were checked" article. 38 tests pass.
 - 2026-11-28 · Duʿāʾ pronunciation in Amharic letters for all 18 duʿāʾs (not Quran), with an on/off switch in Settings. Removed the 'checked' box from Home. 41 tests pass.
 - 2026-11-28 · Counter: segmented ring fills one segment per tap (×1/×3/×7; free = rounds of 33), number pops on each tap. 44 tests pass.
+- 2026-11-29 · Quran never written in another script: transliteration removed from Quran data and screens (duʿāʾs keep it); new icon (open Mushaf, rising sun inside an arch); installed name ሩቅየቲ. 45 tests pass.

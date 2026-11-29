@@ -21,3 +21,11 @@ describe('Amharic pronunciation of duʿāʾs', () => {
     expect(DEFAULT_SETTINGS.amPron).toBe(true);
   });
 });
+
+describe('Quran is never written in another script', () => {
+  it('ayahs carry only the Arabic text and the meanings — no pronunciation', async () => {
+    const { QURAN } = await import('./quran');
+    for (const p of Object.values(QURAN.passages))
+      for (const a of p.ayahs) expect(Object.keys(a).sort(), `${p.surah}:${a.a}`).toEqual(['a', 'am', 'ar', 'en', 's']);
+  });
+});

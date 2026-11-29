@@ -3,10 +3,9 @@
   "sources": {
    "ar": "https://raw.githubusercontent.com/thetruetruth/quran-data-kfgqpc/main/hafs/data/hafsData_v18.json",
    "am": "https://raw.githubusercontent.com/fawazahmed0/quran-api/1/editions/amh-muhammedsadiqan.json",
-   "en": "https://raw.githubusercontent.com/fawazahmed0/quran-api/1/editions/eng-ummmuhammad.json",
-   "tr": "https://raw.githubusercontent.com/fawazahmed0/quran-api/1/editions/ara-quran-la.json"
+   "en": "https://raw.githubusercontent.com/fawazahmed0/quran-api/1/editions/eng-ummmuhammad.json"
   },
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "arabicSha256": "ec462a1faac68b8ec11001d6251c43e6e770e7d982aa1f5b0fc113424afdd9ad"
  },
  "passages": {
@@ -22,56 +21,49 @@
      "a": 1,
      "ar": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ١",
      "am": "በአላህ ስም እጅግ በጣም ሩኅሩህ በጣም አዛኝ በኾነው፡፡",
-     "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful",
-     "tr": "Bismi Allahi alrrahmani alrraheemi"
+     "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful"
     },
     {
      "s": 1,
      "a": 2,
      "ar": "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ ٢",
      "am": "ምስጋና ለአላህ ይገባው የዓለማት ጌታ ለኾነው፤",
-     "en": "[All] praise is [due] to Allah, Lord of the worlds",
-     "tr": "Alhamdu lillahi rabbi alʿalameena"
+     "en": "[All] praise is [due] to Allah, Lord of the worlds"
     },
     {
      "s": 1,
      "a": 3,
      "ar": "ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ٣",
      "am": "እጅግ በጣም ርኅሩህ በጣም አዛኝ",
-     "en": "The Entirely Merciful, the Especially Merciful",
-     "tr": "Alrrahmani alrraheemi"
+     "en": "The Entirely Merciful, the Especially Merciful"
     },
     {
      "s": 1,
      "a": 4,
      "ar": "مَٰلِكِ يَوۡمِ ٱلدِّينِ ٤",
      "am": "የፍርዱ ቀን ባለቤት ለኾነው፡፡",
-     "en": "Sovereign of the Day of Recompense",
-     "tr": "Maliki yawmi alddeeni"
+     "en": "Sovereign of the Day of Recompense"
     },
     {
      "s": 1,
      "a": 5,
      "ar": "إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ ٥",
      "am": "አንተን ብቻ እንግገዛለን፤ አንተንም ብቻ እርዳታን እንለምናለን፡፡",
-     "en": "It is You we worship and You we ask for help",
-     "tr": "Iyyaka naʿbudu waiyyaka nastaʿeenu"
+     "en": "It is You we worship and You we ask for help"
     },
     {
      "s": 1,
      "a": 6,
      "ar": "ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ ٦",
      "am": "ቀጥተኛውን መንገድ ምራን፡፡",
-     "en": "Guide us to the straight path",
-     "tr": "Ihdina alssirata almustaqeema"
+     "en": "Guide us to the straight path"
     },
     {
      "s": 1,
      "a": 7,
      "ar": "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ ٧",
      "am": "የእነዚያን በነርሱ ላይ በጎ የዋልክላቸውን በነሱ ላይ ያልተቆጣህባቸውንና ያልተሳሳቱትንም ሰዎች መንገድ (ምራን፤ በሉ)፡፡",
-     "en": "The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray",
-     "tr": "Sirata allatheena anʿamta ʿalayhim ghayri almaghdoobi ʿalayhim wala alddalleena"
+     "en": "The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray"
     }
    ]
   },
@@ -87,8 +79,7 @@
      "a": 255,
      "ar": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ ٢٥٥",
      "am": "አላህ ከእርሱ በቀር ሌላ አምላክ የለም፡፡ ሕያው ራሱን ቻይ ነው፡፡ ማንገላጀትም እንቅልፍም አትይዘውም፡፡ በሰማያት ውስጥና በምድር ውስጥ ያለው ሁሉ የርሱ ብቻ ነው፡፡ ያ እርሱ ዘንድ በፈቃዱ ቢኾን እንጅ የሚያማልድ ማነው? (ከፍጡሮች) በፊታቸው ያለውንና ከኋላቸው ያለውን ሁሉ ያውቃል፡፡ በሻውም ነገር እንጂ ከዕውቀቱ በምንም ነገር አያካብቡም (አያውቁም)፡፡ መንበሩ ሰማያትንና ምድርን ሰፋ፡፡ ጥበቃቸውም አያቅተውም፡፡ እርሱም የሁሉ በላይ ታላቅ ነው፡፡",
-     "en": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great",
-     "tr": "Allahu la ilaha illa huwa alhayyu alqayyoomu la takhuthuhu sinatun wala nawmun lahu ma fee alssamawati wama fee alardi man tha allathee yashfaʿu ʿindahu illa biithnihi yaʿlamu ma bayna aydeehim wama khalfahum wala yuheetoona bishayin min ʿilmihi illa bima shaa wasiʿa kursiyyuhu alssamawati waalarda wala yaooduhu hifthuhuma wahuwa alʿaliyyu alʿatheemu"
+     "en": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great"
     }
    ]
   },
@@ -104,16 +95,14 @@
      "a": 285,
      "ar": "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ ٢٨٥",
      "am": "መልክተኛው ከጌታው ወደ ርሱ በተወረደው አመነ፡፡ ምእምኖቹም (እንደዚሁ)፡፡ ሁሉም በአላህ፣ በመላዕክቱም፣ በመጻሕፍቱም፣ በመልክተኞቹም ከመልክተኞቹ «በአንድም መካከል አንለይም» (የሚሉ ሲኾኑ) አመኑ፡፡ «ሰማን፤ ታዘዝንም፡፡ ጌታችን ሆይ! ምሕረትህን (እንሻለን)፡፡ መመለሻም ወዳንተ ብቻ ነው» አሉም፡",
-     "en": "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination",
-     "tr": "Amana alrrasoolu bima onzila ilayhi min rabbihi waalmuminoona kullun amana biAllahi wamalaikatihi wakutubihi warusulihi la nufarriqu bayna ahadin min rusulihi waqaloo samiʿna waataʿna ghufranaka rabbana wailayka almaseeru"
+     "en": "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination"
     },
     {
      "s": 2,
      "a": 286,
      "ar": "لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦",
      "am": "አላህ ነፍስን ከችሎታዋ በላይ አያስገድዳትም፡፡ ለርስዋ የሠራችው አላት፡፡ በርስዋም ላይ ያፈራችው (ኀጢአት) አለባት፡፡ (በሉ)፡- ጌታችን ሆይ! ብንረሳ ወይም ብንስት አትያዘን፤ (አትቅጣን)፡፡ ጌታችን ሆይ! ከባድ ሸክምን ከእኛ በፊት በነበሩት ላይ እንደጫንከው በእኛ ላይ አትጫንብን፡፡ ጌታችን ሆይ! ለኛም በርሱ ችሎታ የሌለንን ነገር አታሸክመን፡፡ ከእኛም ይቅርታ አድርግ ለእኛም ምሕረት አድርግ፡፡ እዘንልንም፤ ዋቢያችን አንተ ነህና፡፡ በከሓዲዎች ሕዝቦች ላይም እርዳን፡፡",
-     "en": "Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people",
-     "tr": "La yukallifu Allahu nafsan illa wusʿaha laha ma kasabat waʿalayha ma iktasabat rabbana la tuakhithna in naseena aw akhtana rabbana wala tahmil ʿalayna isran kama hamaltahu ʿala allatheena min qablina rabbana wala tuhammilna ma la taqata lana bihi waoʿfu ʿanna waighfir lana wairhamna anta mawlana faonsurna ʿala alqawmi alkafireena"
+     "en": "Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people"
     }
    ]
   },
@@ -129,24 +118,21 @@
      "a": 284,
      "ar": "لِّلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ وَإِن تُبۡدُواْ مَا فِيٓ أَنفُسِكُمۡ أَوۡ تُخۡفُوهُ يُحَاسِبۡكُم بِهِ ٱللَّهُۖ فَيَغۡفِرُ لِمَن يَشَآءُ وَيُعَذِّبُ مَن يَشَآءُۗ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ ٢٨٤",
      "am": "በሰማያት ውስጥና በምድርም ውስጥ ያለው ሁሉ የአላህ ነው፡፡ በነፍሶቻችሁ ውስጥ ያለውን ብትገልጹ ወይም ብትደብቁት አላህ በርሱ ይቆጣጠራችኋል፡፡ ለሚሻውም ሰው ይምራል፡፡ የሚሻውንም ሰው ይቀጣል፡፡ አላህም በነገሩ ሁሉ ላይ ቻይ ነው፡፡",
-     "en": "To Allah belongs whatever is in the heavens and whatever is in the earth. Whether you show what is within yourselves or conceal it, Allah will bring you to account for it. Then He will forgive whom He wills and punish whom He wills, and Allah is over all things competent",
-     "tr": "Lillahi ma fee alssamawati wama fee alardi wain tubdoo ma fee anfusikum aw tukhfoohu yuhasibkum bihi Allahu fayaghfiru liman yashao wayuʿaththibu man yashao waAllahu ʿala kulli shayin qadeerun"
+     "en": "To Allah belongs whatever is in the heavens and whatever is in the earth. Whether you show what is within yourselves or conceal it, Allah will bring you to account for it. Then He will forgive whom He wills and punish whom He wills, and Allah is over all things competent"
     },
     {
      "s": 2,
      "a": 285,
      "ar": "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ ٢٨٥",
      "am": "መልክተኛው ከጌታው ወደ ርሱ በተወረደው አመነ፡፡ ምእምኖቹም (እንደዚሁ)፡፡ ሁሉም በአላህ፣ በመላዕክቱም፣ በመጻሕፍቱም፣ በመልክተኞቹም ከመልክተኞቹ «በአንድም መካከል አንለይም» (የሚሉ ሲኾኑ) አመኑ፡፡ «ሰማን፤ ታዘዝንም፡፡ ጌታችን ሆይ! ምሕረትህን (እንሻለን)፡፡ መመለሻም ወዳንተ ብቻ ነው» አሉም፡",
-     "en": "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination",
-     "tr": "Amana alrrasoolu bima onzila ilayhi min rabbihi waalmuminoona kullun amana biAllahi wamalaikatihi wakutubihi warusulihi la nufarriqu bayna ahadin min rusulihi waqaloo samiʿna waataʿna ghufranaka rabbana wailayka almaseeru"
+     "en": "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination"
     },
     {
      "s": 2,
      "a": 286,
      "ar": "لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦",
      "am": "አላህ ነፍስን ከችሎታዋ በላይ አያስገድዳትም፡፡ ለርስዋ የሠራችው አላት፡፡ በርስዋም ላይ ያፈራችው (ኀጢአት) አለባት፡፡ (በሉ)፡- ጌታችን ሆይ! ብንረሳ ወይም ብንስት አትያዘን፤ (አትቅጣን)፡፡ ጌታችን ሆይ! ከባድ ሸክምን ከእኛ በፊት በነበሩት ላይ እንደጫንከው በእኛ ላይ አትጫንብን፡፡ ጌታችን ሆይ! ለኛም በርሱ ችሎታ የሌለንን ነገር አታሸክመን፡፡ ከእኛም ይቅርታ አድርግ ለእኛም ምሕረት አድርግ፡፡ እዘንልንም፤ ዋቢያችን አንተ ነህና፡፡ በከሓዲዎች ሕዝቦች ላይም እርዳን፡፡",
-     "en": "Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people",
-     "tr": "La yukallifu Allahu nafsan illa wusʿaha laha ma kasabat waʿalayha ma iktasabat rabbana la tuakhithna in naseena aw akhtana rabbana wala tahmil ʿalayna isran kama hamaltahu ʿala allatheena min qablina rabbana wala tuhammilna ma la taqata lana bihi waoʿfu ʿanna waighfir lana wairhamna anta mawlana faonsurna ʿala alqawmi alkafireena"
+     "en": "Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people"
     }
    ]
   },
@@ -162,32 +148,28 @@
      "a": 1,
      "ar": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١",
      "am": "በል «እርሱ አላህ አንድ ነው፡፡",
-     "en": "Say, \"He is Allah, [who is] One",
-     "tr": "Qul huwa Allahu ahadun"
+     "en": "Say, \"He is Allah, [who is] One"
     },
     {
      "s": 112,
      "a": 2,
      "ar": "ٱللَّهُ ٱلصَّمَدُ ٢",
      "am": "«አላህ (የሁሉ) መጠጊያ ነው፡፡",
-     "en": "Allah, the Eternal Refuge",
-     "tr": "Allahu alssamadu"
+     "en": "Allah, the Eternal Refuge"
     },
     {
      "s": 112,
      "a": 3,
      "ar": "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣",
      "am": "«አልወለደም፤ አልተወለደምም፡፡",
-     "en": "He neither begets nor is born",
-     "tr": "Lam yalid walam yooladu"
+     "en": "He neither begets nor is born"
     },
     {
      "s": 112,
      "a": 4,
      "ar": "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤",
      "am": "«ለእርሱም አንድም ብጤ የለውም፡፡»",
-     "en": "Nor is there to Him any equivalent",
-     "tr": "Walam yakun lahu kufuwan ahadun"
+     "en": "Nor is there to Him any equivalent"
     }
    ]
   },
@@ -203,40 +185,35 @@
      "a": 1,
      "ar": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١",
      "am": "በል «በተፈልቃቂው ጎህ ጌታ እጠበቃለሁ፡፡",
-     "en": "Say, \"I seek refuge in the Lord of daybreak",
-     "tr": "Qul aʿoothu birabbi alfalaqi"
+     "en": "Say, \"I seek refuge in the Lord of daybreak"
     },
     {
      "s": 113,
      "a": 2,
      "ar": "مِن شَرِّ مَا خَلَقَ ٢",
      "am": "«ከፈጠረው ፍጡር ሁሉ ክፋት፡፡",
-     "en": "From the evil of that which He created",
-     "tr": "Min sharri ma khalaqa"
+     "en": "From the evil of that which He created"
     },
     {
      "s": 113,
      "a": 3,
      "ar": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣",
      "am": "«ከሌሊትም ክፋት ባጨለመ ጊዜ፤",
-     "en": "And from the evil of darkness when it settles",
-     "tr": "Wamin sharri ghasiqin itha waqaba"
+     "en": "And from the evil of darkness when it settles"
     },
     {
      "s": 113,
      "a": 4,
      "ar": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤",
      "am": "«በተቋጠሩ (ክሮች) ላይ ተፊዎች ከኾኑት (ደጋሚ) ሴቶችም ክፋት፡፡",
-     "en": "And from the evil of the blowers in knots",
-     "tr": "Wamin sharri alnnaffathati fee alʿuqadi"
+     "en": "And from the evil of the blowers in knots"
     },
     {
      "s": 113,
      "a": 5,
      "ar": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥",
      "am": "«ከምቀኛም ክፋት በተመቀኘ ጊዜ፤ (እጠበቃለሁ በል)፡፡»",
-     "en": "And from the evil of an envier when he envies",
-     "tr": "Wamin sharri hasidin itha hasada"
+     "en": "And from the evil of an envier when he envies"
     }
    ]
   },
@@ -252,48 +229,42 @@
      "a": 1,
      "ar": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١",
      "am": "በል «በሰዎች ፈጣሪ እጠበቃለሁ፡፡",
-     "en": "Say, \"I seek refuge in the Lord of mankind",
-     "tr": "Qul aʿoothu birabbi alnnasi"
+     "en": "Say, \"I seek refuge in the Lord of mankind"
     },
     {
      "s": 114,
      "a": 2,
      "ar": "مَلِكِ ٱلنَّاسِ ٢",
      "am": "«የሰዎች ሁሉ ንጉሥ በኾነው፡፡",
-     "en": "The Sovereign of mankind",
-     "tr": "Maliki alnnasi"
+     "en": "The Sovereign of mankind"
     },
     {
      "s": 114,
      "a": 3,
      "ar": "إِلَٰهِ ٱلنَّاسِ ٣",
      "am": "«የሰዎች አምላክ በኾነው፡፡",
-     "en": "The God of mankind",
-     "tr": "Ilahi alnnasi"
+     "en": "The God of mankind"
     },
     {
      "s": 114,
      "a": 4,
      "ar": "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤",
      "am": "«ብቅ እልም ባይ ከኾነው ጎትጓች (ሰይጣን) ክፋት፡፡",
-     "en": "From the evil of the retreating whisperer",
-     "tr": "Min sharri alwaswasi alkhannasi"
+     "en": "From the evil of the retreating whisperer"
     },
     {
      "s": 114,
      "a": 5,
      "ar": "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥",
      "am": "«ከዚያ በሰዎች ልቦች ውስጥ የሚጎተጉት ከኾነው፡፡",
-     "en": "Who whispers [evil] into the breasts of mankind",
-     "tr": "Allathee yuwaswisu fee sudoori alnnasi"
+     "en": "Who whispers [evil] into the breasts of mankind"
     },
     {
      "s": 114,
      "a": 6,
      "ar": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦",
      "am": "«ከጋኔኖችም ከሰዎችም (ሰይጣናት እጠበቃለሁ በል)፡፡»",
-     "en": "From among the jinn and mankind",
-     "tr": "Mina aljinnati wa alnnasi"
+     "en": "From among the jinn and mankind"
     }
    ]
   },
@@ -309,40 +280,35 @@
      "a": 1,
      "ar": "الٓمٓ ١",
      "am": "አ.ለ.መ (አሊፍ ላም ሚም)፤",
-     "en": "Alif, Lam, Meem",
-     "tr": "Aliflammeem"
+     "en": "Alif, Lam, Meem"
     },
     {
      "s": 3,
      "a": 2,
      "ar": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ ٢",
      "am": "አላህ ከርሱ በስተቀር ሌላ አምላክ የለም፡፡ (እርሱ) ሕያው ሁሉን ነገር አስተናባሪ ነው፡፡",
-     "en": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of existence",
-     "tr": "Allahu la ilaha illa huwa alhayyu alqayyoomu"
+     "en": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of existence"
     },
     {
      "s": 3,
      "a": 3,
      "ar": "نَزَّلَ عَلَيۡكَ ٱلۡكِتَٰبَ بِٱلۡحَقِّ مُصَدِّقٗا لِّمَا بَيۡنَ يَدَيۡهِ وَأَنزَلَ ٱلتَّوۡرَىٰةَ وَٱلۡإِنجِيلَ ٣",
      "am": "ከርሱ በፊት ያሉትን መጻሕፍት የሚያረጋግጥ ሲኾን መጽሐፉን (ቁርኣንን) ባንተ ላይ ከፋፍሎ በእውነት አወረደ፡፡ ተውራትንና ኢንጂልንም አውርዷል፡፡",
-     "en": "He has sent down upon you, [O Muhammad], the Book in truth, confirming what was before it. And He revealed the Torah and the Gospel",
-     "tr": "Nazzala ʿalayka alkitaba bialhaqqi musaddiqan lima bayna yadayhi waanzala alttawrata waalinjeela"
+     "en": "He has sent down upon you, [O Muhammad], the Book in truth, confirming what was before it. And He revealed the Torah and the Gospel"
     },
     {
      "s": 3,
      "a": 4,
      "ar": "مِن قَبۡلُ هُدٗى لِّلنَّاسِ وَأَنزَلَ ٱلۡفُرۡقَانَۗ إِنَّ ٱلَّذِينَ كَفَرُواْ بِـَٔايَٰتِ ٱللَّهِ لَهُمۡ عَذَابٞ شَدِيدٞۗ وَٱللَّهُ عَزِيزٞ ذُو ٱنتِقَامٍ ٤",
      "am": "(ከቁርኣን) በፊት ለሰዎች መሪ አድርጎ (አወረዳቸው)፡፡ ፉርቃንንም አወረደ፡፡ እነዚያ በአላህ ተዓምራቶች የካዱ ለእነርሱ ብርቱ ቅጣት አላቸው፡፡ አላህም አሸናፊ የመበቀል ባለቤት ነው፡፡",
-     "en": "Before, as guidance for the people. And He revealed the Qur'an. Indeed, those who disbelieve in the verses of Allah will have a severe punishment, and Allah is exalted in Might, the Owner of Retribution",
-     "tr": "Min qablu hudan lilnnasi waanzala alfurqana inna allatheena kafaroo biayati Allahi lahum ʿathabun shadeedun waAllahu ʿazeezun thoo intiqamin"
+     "en": "Before, as guidance for the people. And He revealed the Qur'an. Indeed, those who disbelieve in the verses of Allah will have a severe punishment, and Allah is exalted in Might, the Owner of Retribution"
     },
     {
      "s": 3,
      "a": 5,
      "ar": "إِنَّ ٱللَّهَ لَا يَخۡفَىٰ عَلَيۡهِ شَيۡءٞ فِي ٱلۡأَرۡضِ وَلَا فِي ٱلسَّمَآءِ ٥",
      "am": "አላህ በምድርም በሰማይም ምንም ነገር በርሱ ላይ አይሰወርም፡፡",
-     "en": "Indeed, from Allah nothing is hidden in the earth nor in the heaven",
-     "tr": "Inna Allaha la yakhfa ʿalayhi shayon fee alardi wala fee alssamai"
+     "en": "Indeed, from Allah nothing is hidden in the earth nor in the heaven"
     }
    ]
   },
@@ -358,88 +324,77 @@
      "a": 190,
      "ar": "إِنَّ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَٱخۡتِلَٰفِ ٱلَّيۡلِ وَٱلنَّهَارِ لَأٓيَٰتٖ لِّأُوْلِي ٱلۡأَلۡبَٰبِ ١٩٠",
      "am": "ሰማያትንና ምድርን በመፍጠር ሌሊትና ቀንንም በመተካካት ለባለ አእምሮዎች በእርግጥ ምልክቶች አሉ፡፡",
-     "en": "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding",
-     "tr": "Inna fee khalqi alssamawati waalardi waikhtilafi allayli waalnnahari laayatin liolee alalbabi"
+     "en": "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding"
     },
     {
      "s": 3,
      "a": 191,
      "ar": "ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلٗا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ ١٩١",
      "am": "(እነርሱም) እነዚያ ቆመው፣ ተቀምጠውም፣ በጎኖቻቸው ተጋድመውም አላህን የሚያወሱ በሰማያትና በምድር አፈጣጠርም የሚያስተነትኑ፡- «ጌታችን ሆይ! ይኸን በከንቱ አልፈጠርከውም፤ ጥራት ይገባህ፤ ከእሳትም ቅጣት ጠብቀን» የሚሉ ናቸው፡፡",
-     "en": "Who remember Allah while standing or sitting or [lying] on their sides and give thought to the creation of the heavens and the earth, [saying], \"Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire",
-     "tr": "Allatheena yathkuroona Allaha qiyaman waquʿoodan waʿala junoobihim wayatafakkaroona fee khalqi alssamawati waalardi rabbana ma khalaqta hatha batilan subhanaka faqina ʿathaba alnnari"
+     "en": "Who remember Allah while standing or sitting or [lying] on their sides and give thought to the creation of the heavens and the earth, [saying], \"Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire"
     },
     {
      "s": 3,
      "a": 192,
      "ar": "رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٖ ١٩٢",
      "am": "«ጌታችን ሆይ! አንተ እሳት የምታገባውን ሰው በእርግጥ አዋረድከው፤ ለበደለኞችም ምንም ረዳቶች የሉዋቸውም፡፡»",
-     "en": "Our Lord, indeed whoever You admit to the Fire - You have disgraced him, and for the wrongdoers there are no helpers",
-     "tr": "Rabbana innaka man tudkhili alnnara faqad akhzaytahu wama lilththalimeena min ansarin"
+     "en": "Our Lord, indeed whoever You admit to the Fire - You have disgraced him, and for the wrongdoers there are no helpers"
     },
     {
      "s": 3,
      "a": 193,
      "ar": "رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيٗا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ ١٩٣",
      "am": "«ጌታችን ሆይ! እኛ በጌታችሁ እመኑ በማለት ወደ እምነት የሚጠራን ጠሪ ሰማን፡፡ አመንም፡፡ ጌታችን ሆይ! ኃጢአቶቻችንንም ለኛ ማር፡፡ ክፉ ሥራዎቻችንንም ከኛ አብስ፡፡ ከንጹሖቹም ሰዎች ጋር ግደለን፤»",
-     "en": "Our Lord, indeed we have heard a caller calling to faith, [saying], 'Believe in your Lord,' and we have believed. Our Lord, so forgive us our sins and remove from us our misdeeds and cause us to die with the righteous",
-     "tr": "Rabbana innana samiʿna munadiyan yunadee lileemani an aminoo birabbikum faamanna rabbana faighfir lana thunoobana wakaffir ʿanna sayyiatina watawaffana maʿa alabrari"
+     "en": "Our Lord, indeed we have heard a caller calling to faith, [saying], 'Believe in your Lord,' and we have believed. Our Lord, so forgive us our sins and remove from us our misdeeds and cause us to die with the righteous"
     },
     {
      "s": 3,
      "a": 194,
      "ar": "رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخۡزِنَا يَوۡمَ ٱلۡقِيَٰمَةِۖ إِنَّكَ لَا تُخۡلِفُ ٱلۡمِيعَادَ ١٩٤",
      "am": "«ጌታችን ሆይ! በመልክተኞችህም ላይ ተስፋ ቃል ያደረግክልንን ስጠን፡፡ በትንሣኤ ቀንም አታዋርደን፡፡ አንተ ቀጠሮን አታፈርስምና» (የሚሉ ናቸው)፡፡",
-     "en": "Our Lord, and grant us what You promised us through Your messengers and do not disgrace us on the Day of Resurrection. Indeed, You do not fail in [Your] promise",
-     "tr": "Rabbana waatina ma waʿadtana ʿala rusulika wala tukhzina yawma alqiyamati innaka la tukhlifu almeeʿada"
+     "en": "Our Lord, and grant us what You promised us through Your messengers and do not disgrace us on the Day of Resurrection. Indeed, You do not fail in [Your] promise"
     },
     {
      "s": 3,
      "a": 195,
      "ar": "فَٱسۡتَجَابَ لَهُمۡ رَبُّهُمۡ أَنِّي لَآ أُضِيعُ عَمَلَ عَٰمِلٖ مِّنكُم مِّن ذَكَرٍ أَوۡ أُنثَىٰۖ بَعۡضُكُم مِّنۢ بَعۡضٖۖ فَٱلَّذِينَ هَاجَرُواْ وَأُخۡرِجُواْ مِن دِيَٰرِهِمۡ وَأُوذُواْ فِي سَبِيلِي وَقَٰتَلُواْ وَقُتِلُواْ لَأُكَفِّرَنَّ عَنۡهُمۡ سَيِّـَٔاتِهِمۡ وَلَأُدۡخِلَنَّهُمۡ جَنَّٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ ثَوَابٗا مِّنۡ عِندِ ٱللَّهِۚ وَٱللَّهُ عِندَهُۥ حُسۡنُ ٱلثَّوَابِ ١٩٥",
      "am": "ጌታቸውም «እኔ ከእናንተ ከወንድ ወይም ከሴት የሠሪን ሥራ አላጠፋም፡፡ ከፊላችሁ ከከፊሉ ነው፤ በማለት ለነርሱ ልመናቸውን ተቀበለ፡፡ እነዚያም የተሰደዱ ከአገሮቻቸውም የተባረሩ በመንገዴም የተጠቁ የተጋደሉም የተገደሉም ክፉ ሥራዎቻቸውን ከእነርሱ በእርግጥ አብሳለሁ፡፡ በሥሮቻቸውም ወንዞች የሚፈሱባቸውን ገነቶች በእርግጥ አገባቸዋለሁ፡፡ ከአላህ ዘንድ የኾነን ምንዳ (ይመነዳሉ)፡፡ አላህም እርሱ ዘንድ መልካም ምንዳ አልለ፡፡ »",
-     "en": "And their Lord responded to them, \"Never will I allow to be lost the work of [any] worker among you, whether male or female; you are of one another. So those who emigrated or were evicted from their homes or were harmed in My cause or fought or were killed - I will surely remove from them their misdeeds, and I will surely admit them to gardens beneath which rivers flow as reward from Allah, and Allah has with Him the best reward",
-     "tr": "Faistajaba lahum rabbuhum annee la odeeʿu ʿamala ʿamilin minkum min thakarin aw ontha baʿdukum min baʿdin faallatheena hajaroo waokhrijoo min diyarihim waoothoo fee sabeelee waqataloo waqutiloo laokaffiranna ʿanhum sayyiatihim walaodkhilannahum jannatin tajree min tahtiha alanharu thawaban min ʿindi Allahi waAllahu ʿindahu husnu alththawabi"
+     "en": "And their Lord responded to them, \"Never will I allow to be lost the work of [any] worker among you, whether male or female; you are of one another. So those who emigrated or were evicted from their homes or were harmed in My cause or fought or were killed - I will surely remove from them their misdeeds, and I will surely admit them to gardens beneath which rivers flow as reward from Allah, and Allah has with Him the best reward"
     },
     {
      "s": 3,
      "a": 196,
      "ar": "لَا يَغُرَّنَّكَ تَقَلُّبُ ٱلَّذِينَ كَفَرُواْ فِي ٱلۡبِلَٰدِ ١٩٦",
      "am": "የእነዚያ የካዱት ሰዎች በአገሮች መንፈላሰስ አያታልህ፡፡",
-     "en": "Be not deceived by the [uninhibited] movement of the disbelievers throughout the land",
-     "tr": "La yaghurrannaka taqallubu allatheena kafaroo fee albiladi"
+     "en": "Be not deceived by the [uninhibited] movement of the disbelievers throughout the land"
     },
     {
      "s": 3,
      "a": 197,
      "ar": "مَتَٰعٞ قَلِيلٞ ثُمَّ مَأۡوَىٰهُمۡ جَهَنَّمُۖ وَبِئۡسَ ٱلۡمِهَادُ ١٩٧",
      "am": "አነስተኛ ጥቅም ነው፡፡ ከዚያም መኖሪያቸው ገሀነም ናት፡፡ ምን ትከፋም ምንጣፍ",
-     "en": "[It is but] a small enjoyment; then their [final] refuge is Hell, and wretched is the resting place",
-     "tr": "Mataʿun qaleelun thumma mawahum jahannamu wabisa almihadu"
+     "en": "[It is but] a small enjoyment; then their [final] refuge is Hell, and wretched is the resting place"
     },
     {
      "s": 3,
      "a": 198,
      "ar": "لَٰكِنِ ٱلَّذِينَ ٱتَّقَوۡاْ رَبَّهُمۡ لَهُمۡ جَنَّٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَا نُزُلٗا مِّنۡ عِندِ ٱللَّهِۗ وَمَا عِندَ ٱللَّهِ خَيۡرٞ لِّلۡأَبۡرَارِ ١٩٨",
      "am": "ግን እነዚያ ጌታቸውን የፈሩ ለእነሱ ከሥሮቻቸው ወንዞች የሚፈሱባቸው ገነቶች በውስጧ ዘውታሪዎች ሲኾኑ ከአላህ ዘንድ (የተሰጡ) መስተንግዶዎች አሏቸው፡፡ አላህም ዘንድ ያለው (ምንዳ) ለበጎ ሠሪዎች በላጭ ነው፡፡",
-     "en": "But those who feared their Lord will have gardens beneath which rivers flow, abiding eternally therein, as accommodation from Allah. And that which is with Allah is best for the righteous",
-     "tr": "Lakini allatheena ittaqaw rabbahum lahum jannatun tajree min tahtiha alanharu khalideena feeha nuzulan min ʿindi Allahi wama ʿinda Allahi khayrun lilabrari"
+     "en": "But those who feared their Lord will have gardens beneath which rivers flow, abiding eternally therein, as accommodation from Allah. And that which is with Allah is best for the righteous"
     },
     {
      "s": 3,
      "a": 199,
      "ar": "وَإِنَّ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ لَمَن يُؤۡمِنُ بِٱللَّهِ وَمَآ أُنزِلَ إِلَيۡكُمۡ وَمَآ أُنزِلَ إِلَيۡهِمۡ خَٰشِعِينَ لِلَّهِ لَا يَشۡتَرُونَ بِـَٔايَٰتِ ٱللَّهِ ثَمَنٗا قَلِيلًاۚ أُوْلَٰٓئِكَ لَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡۗ إِنَّ ٱللَّهَ سَرِيعُ ٱلۡحِسَابِ ١٩٩",
      "am": "ከመጽሐፉም ባለቤቶች ለአላህ ፈሪዎች በአላህ አንቀጾችም ጥቂትን ዋጋ የማይለወጡ ሲኾኑ በአላህና በዚያ ወደ እናንተ በተወረደው በዚያም ወደእነርሱ በተወረደው የሚያምኑ ሰዎች አልሉ፡፡ እነዚያ ለእነርሱ በጌታቸው ዘንድ ምንዳቸው አላቸው፡፡ አላህ ምርመራው ፈጣን ነው፡፡",
-     "en": "And indeed, among the People of the Scripture are those who believe in Allah and what was revealed to you and what was revealed to them, [being] humbly submissive to Allah. They do not exchange the verses of Allah for a small price. Those will have their reward with their Lord. Indeed, Allah is swift in account",
-     "tr": "Wainna min ahli alkitabi laman yuminu biAllahi wama onzila ilaykum wama onzila ilayhim khashiʿeena lillahi la yashtaroona biayati Allahi thamanan qaleelan olaika lahum ajruhum ʿinda rabbihim inna Allaha sareeʿu alhisabi"
+     "en": "And indeed, among the People of the Scripture are those who believe in Allah and what was revealed to you and what was revealed to them, [being] humbly submissive to Allah. They do not exchange the verses of Allah for a small price. Those will have their reward with their Lord. Indeed, Allah is swift in account"
     },
     {
      "s": 3,
      "a": 200,
      "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱصۡبِرُواْ وَصَابِرُواْ وَرَابِطُواْ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُفۡلِحُونَ ٢٠٠",
      "am": "እናንተ ያመናችሁ ሆይ! ታገሱ ተበራቱም፡፡ (በጦር ኬላ ላይ) ተሰለፉም፡፡ ትድኑም ዘንድ አላህን ፍሩ፡፡",
-     "en": "O you who have believed, persevere and endure and remain stationed and fear Allah that you may be successful",
-     "tr": "Ya ayyuha allatheena amanoo isbiroo wasabiroo warabitoo waittaqoo Allaha laʿallakum tuflihoona"
+     "en": "O you who have believed, persevere and endure and remain stationed and fear Allah that you may be successful"
     }
    ]
   },
@@ -455,80 +410,70 @@
      "a": 1,
      "ar": "وَٱلصَّٰٓفَّٰتِ صَفّٗا ١",
      "am": "መሰለፍን በሚሰለፉት፡፡",
-     "en": "By those [angels] lined up in rows",
-     "tr": "Waalssaffati saffan"
+     "en": "By those [angels] lined up in rows"
     },
     {
      "s": 37,
      "a": 2,
      "ar": "فَٱلزَّٰجِرَٰتِ زَجۡرٗا ٢",
      "am": "መገሠጽንም በሚገሥጹት፤",
-     "en": "And those who drive [the clouds]",
-     "tr": "Faalzzajirati zajran"
+     "en": "And those who drive [the clouds]"
     },
     {
      "s": 37,
      "a": 3,
      "ar": "فَٱلتَّٰلِيَٰتِ ذِكۡرًا ٣",
      "am": "ቁርኣንንም በሚያነቡት እምላለሁ፡፡",
-     "en": "And those who recite the message",
-     "tr": "Faalttaliyati thikran"
+     "en": "And those who recite the message"
     },
     {
      "s": 37,
      "a": 4,
      "ar": "إِنَّ إِلَٰهَكُمۡ لَوَٰحِدٞ ٤",
      "am": "አምላካችሁ በእርግጥ አንድ ነው፡፡",
-     "en": "Indeed, your God is One",
-     "tr": "Inna ilahakum lawahidun"
+     "en": "Indeed, your God is One"
     },
     {
      "s": 37,
      "a": 5,
      "ar": "رَّبُّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَيۡنَهُمَا وَرَبُّ ٱلۡمَشَٰرِقِ ٥",
      "am": "የሰማያትና የምድር በመካከላቸው ያለውም ፍጡር ሁሉ ጌታ ነው፡፡ የምሥራቆችም ጌታ ነው፡፡",
-     "en": "Lord of the heavens and the earth and that between them and Lord of the sunrises",
-     "tr": "Rabbu alssamawati waalardi wama baynahuma warabbu almashariqi"
+     "en": "Lord of the heavens and the earth and that between them and Lord of the sunrises"
     },
     {
      "s": 37,
      "a": 6,
      "ar": "إِنَّا زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنۡيَا بِزِينَةٍ ٱلۡكَوَاكِبِ ٦",
      "am": "እኛ ቅርቢቱን ሰማይ በከዋክብት ጌጥ አጌጥናት፡፡",
-     "en": "Indeed, We have adorned the nearest heaven with an adornment of stars",
-     "tr": "Inna zayyanna alssamaa alddunya bizeenatin alkawakibi"
+     "en": "Indeed, We have adorned the nearest heaven with an adornment of stars"
     },
     {
      "s": 37,
      "a": 7,
      "ar": "وَحِفۡظٗا مِّن كُلِّ شَيۡطَٰنٖ مَّارِدٖ ٧",
      "am": "አመጸኛም ከሆነ ሰይጣን ሁሉ መጠበቅን ጠበቅናት፡፡",
-     "en": "And as protection against every rebellious devil",
-     "tr": "Wahifthan min kulli shaytanin maridin"
+     "en": "And as protection against every rebellious devil"
     },
     {
      "s": 37,
      "a": 8,
      "ar": "لَّا يَسَّمَّعُونَ إِلَى ٱلۡمَلَإِ ٱلۡأَعۡلَىٰ وَيُقۡذَفُونَ مِن كُلِّ جَانِبٖ ٨",
      "am": "ወደላይኛው ሰራዊት አያዳምጡም፡፡ ከየወገኑም ሁሉ ችቦ ይጣልባቸዋል፡፡",
-     "en": "[So] they may not listen to the exalted assembly [of angels] and are pelted from every side",
-     "tr": "La yassammaʿoona ila almalai alaʿla wayuqthafoona min kulli janibin"
+     "en": "[So] they may not listen to the exalted assembly [of angels] and are pelted from every side"
     },
     {
      "s": 37,
      "a": 9,
      "ar": "دُحُورٗاۖ وَلَهُمۡ عَذَابٞ وَاصِبٌ ٩",
      "am": "የሚባረሩ ሲሆኑ (ይጣልባቸዋል)፡፡ ለእነሱም ዘውታሪ ቅጣት አላቸው፡፡",
-     "en": "Repelled; and for them is a constant punishment",
-     "tr": "Duhooran walahum ʿathabun wasibun"
+     "en": "Repelled; and for them is a constant punishment"
     },
     {
      "s": 37,
      "a": 10,
      "ar": "إِلَّا مَنۡ خَطِفَ ٱلۡخَطۡفَةَ فَأَتۡبَعَهُۥ شِهَابٞ ثَاقِبٞ ١٠",
      "am": "ንጥቂያን የነጠቀ ወዲያውም አብሪ ኮከብ የተከተለው ሲቀር፤ (እርሱ ይሰማዋል)፡፡",
-     "en": "Except one who snatches [some words] by theft, but they are pursued by a burning flame, piercing [in brightness]",
-     "tr": "Illa man khatifa alkhatfata faatbaʿahu shihabun thaqibun"
+     "en": "Except one who snatches [some words] by theft, but they are pursued by a burning flame, piercing [in brightness]"
     }
    ]
   },
@@ -544,224 +489,196 @@
      "a": 1,
      "ar": "قُلۡ أُوحِيَ إِلَيَّ أَنَّهُ ٱسۡتَمَعَ نَفَرٞ مِّنَ ٱلۡجِنِّ فَقَالُوٓاْ إِنَّا سَمِعۡنَا قُرۡءَانًا عَجَبٗا ١",
      "am": "(ሙሐመድ ሆይ!) በል «እነሆ ከጂን የኾኑ ጭፈሮች (ቁርኣንን) አዳመጡ፡፡‹እኛ አስደናቂ የኾነን ቁርኣን ሰማንም› አሉ ማለት ወደእኔ ተወረደ፡፡",
-     "en": "Say, [O Muhammad], \"It has been revealed to me that a group of the jinn listened and said, 'Indeed, we have heard an amazing Qur'an",
-     "tr": "Qul oohiya ilayya annahu istamaʿa nafarun mina aljinni faqaloo inna samiʿna quranan ʿajaban"
+     "en": "Say, [O Muhammad], \"It has been revealed to me that a group of the jinn listened and said, 'Indeed, we have heard an amazing Qur'an"
     },
     {
      "s": 72,
      "a": 2,
      "ar": "يَهۡدِيٓ إِلَى ٱلرُّشۡدِ فَـَٔامَنَّا بِهِۦۖ وَلَن نُّشۡرِكَ بِرَبِّنَآ أَحَدٗا ٢",
      "am": "‹ወደ ቀጥታ መንገድ የሚመራን (ቁርአን ሰማን)፡፡ በእርሱም አመንን፡፡ በጌታችንም አንድንም አናጋራም፡፡›",
-     "en": "It guides to the right course, and we have believed in it. And we will never associate with our Lord anyone",
-     "tr": "Yahdee ila alrrushdi faamanna bihi walan nushrika birabbina ahadan"
+     "en": "It guides to the right course, and we have believed in it. And we will never associate with our Lord anyone"
     },
     {
      "s": 72,
      "a": 3,
      "ar": "وَأَنَّهُۥ تَعَٰلَىٰ جَدُّ رَبِّنَا مَا ٱتَّخَذَ صَٰحِبَةٗ وَلَا وَلَدٗا ٣",
      "am": "‹እነሆም የጌታችን ክብር ላቀ፡፡ ሚስትንም ልጅንም አልያዘም፡፡›",
-     "en": "And [it teaches] that exalted is the nobleness of our Lord; He has not taken a wife or a son",
-     "tr": "Waannahu taʿala jaddu rabbina ma ittakhatha sahibatan wala waladan"
+     "en": "And [it teaches] that exalted is the nobleness of our Lord; He has not taken a wife or a son"
     },
     {
      "s": 72,
      "a": 4,
      "ar": "وَأَنَّهُۥ كَانَ يَقُولُ سَفِيهُنَا عَلَى ٱللَّهِ شَطَطٗا ٤",
      "am": "‹እነሆም ቂላችን በአላህ ላይ ወሰን ያለፈን (ውሸት) ይናገር ነበር፡፡›",
-     "en": "And that our foolish one has been saying about Allah an excessive transgression",
-     "tr": "Waannahu kana yaqoolu safeehuna ʿala Allahi shatatan"
+     "en": "And that our foolish one has been saying about Allah an excessive transgression"
     },
     {
      "s": 72,
      "a": 5,
      "ar": "وَأَنَّا ظَنَنَّآ أَن لَّن تَقُولَ ٱلۡإِنسُ وَٱلۡجِنُّ عَلَى ٱللَّهِ كَذِبٗا ٥",
      "am": "‹እኛም ሰዎችና ጋኔኖች በአላህ ላይ ውሸትን (ቃል) አይናገሩም ማለትን ጠረጠርን፡፡›",
-     "en": "And we had thought that mankind and the jinn would never speak about Allah a lie",
-     "tr": "Waanna thananna an lan taqoola alinsu waaljinnu ʿala Allahi kathiban"
+     "en": "And we had thought that mankind and the jinn would never speak about Allah a lie"
     },
     {
      "s": 72,
      "a": 6,
      "ar": "وَأَنَّهُۥ كَانَ رِجَالٞ مِّنَ ٱلۡإِنسِ يَعُوذُونَ بِرِجَالٖ مِّنَ ٱلۡجِنِّ فَزَادُوهُمۡ رَهَقٗا ٦",
      "am": "‹እነሆም ከሰዎች የኾኑ ወንዶች በጋኔን ወንዶች ይጠበቁ ነበሩ፡፡ ኩራትንም ጨመሩዋቸው፡፡›",
-     "en": "And there were men from mankind who sought refuge in men from the jinn, so they [only] increased them in burden",
-     "tr": "Waannahu kana rijalun mina alinsi yaʿoothoona birijalin mina aljinni fazadoohum rahaqan"
+     "en": "And there were men from mankind who sought refuge in men from the jinn, so they [only] increased them in burden"
     },
     {
      "s": 72,
      "a": 7,
      "ar": "وَأَنَّهُمۡ ظَنُّواْ كَمَا ظَنَنتُمۡ أَن لَّن يَبۡعَثَ ٱللَّهُ أَحَدٗا ٧",
      "am": "‹እነርሱም አላህ አንድንም አይቀሰቅስም ማለትን እንደጠረጠራችሁ ጠረጠሩ፡፡›",
-     "en": "And they had thought, as you thought, that Allah would never send anyone [as a messenger]",
-     "tr": "Waannahum thannoo kama thanantum an lan yabʿatha Allahu ahadan"
+     "en": "And they had thought, as you thought, that Allah would never send anyone [as a messenger]"
     },
     {
      "s": 72,
      "a": 8,
      "ar": "وَأَنَّا لَمَسۡنَا ٱلسَّمَآءَ فَوَجَدۡنَٰهَا مُلِئَتۡ حَرَسٗا شَدِيدٗا وَشُهُبٗا ٨",
      "am": "‹እኛም ሰማይን (ለመድረስ) ፈለግን፡፡ ብርቱ ጠባቂዎችንና ችቦዎችንም ተሞልታ አገኘናት፡፡",
-     "en": "And we have sought [to reach] the heaven but found it filled with powerful guards and burning flames",
-     "tr": "Waanna lamasna alssamaa fawajadnaha muliat harasan shadeedan washuhuban"
+     "en": "And we have sought [to reach] the heaven but found it filled with powerful guards and burning flames"
     },
     {
      "s": 72,
      "a": 9,
      "ar": "وَأَنَّا كُنَّا نَقۡعُدُ مِنۡهَا مَقَٰعِدَ لِلسَّمۡعِۖ فَمَن يَسۡتَمِعِ ٱلۡأٓنَ يَجِدۡ لَهُۥ شِهَابٗا رَّصَدٗا ٩",
      "am": "‹እኛም ከእርሷ (ወሬን) ለማደመጥ በመቀመጫዎች እንቀመጥ ነበርን፡፡ አሁን ግን የሚያዳምጥ ሰው ለእርሱ ተጠባባቂ ችቦን ያገኛል፡፡",
-     "en": "And we used to sit therein in positions for hearing, but whoever listens now will find a burning flame lying in wait for him",
-     "tr": "Waanna kunna naqʿudu minha maqaʿida lilssamʿi faman yastamiʿi alana yajid lahu shihaban rasadan"
+     "en": "And we used to sit therein in positions for hearing, but whoever listens now will find a burning flame lying in wait for him"
     },
     {
      "s": 72,
      "a": 10,
      "ar": "وَأَنَّا لَا نَدۡرِيٓ أَشَرٌّ أُرِيدَ بِمَن فِي ٱلۡأَرۡضِ أَمۡ أَرَادَ بِهِمۡ رَبُّهُمۡ رَشَدٗا ١٠",
      "am": "‹እኛም በምድር ውስጥ ባልሉ ሰዎች ክፉ ተሽቷል? ወይስ በእነርሱ ጌታቸው ደግን ነገር ሽቷል? ማለትን አናውቅም፡፡",
-     "en": "And we do not know [therefore] whether evil is intended for those on earth or whether their Lord intends for them a right course",
-     "tr": "Waanna la nadree asharrun oreeda biman fee alardi am arada bihim rabbuhum rashadan"
+     "en": "And we do not know [therefore] whether evil is intended for those on earth or whether their Lord intends for them a right course"
     },
     {
      "s": 72,
      "a": 11,
      "ar": "وَأَنَّا مِنَّا ٱلصَّٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَۖ كُنَّا طَرَآئِقَ قِدَدٗا ١١",
      "am": "‹እኛም ከእኛ ውስጥ ደጎች አልሉ፡፡ ከኛም ከዚህ ሌላ የኾኑ አልሉ፡፡ የተለያዩ መንገዶች (ባለ ቤቶች) ነበርን፡፡",
-     "en": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways",
-     "tr": "Waanna minna alssalihoona waminna doona thalika kunna taraiqa qidadan"
+     "en": "And among us are the righteous, and among us are [others] not so; we were [of] divided ways"
     },
     {
      "s": 72,
      "a": 12,
      "ar": "وَأَنَّا ظَنَنَّآ أَن لَّن نُّعۡجِزَ ٱللَّهَ فِي ٱلۡأَرۡضِ وَلَن نُّعۡجِزَهُۥ هَرَبٗا ١٢",
      "am": "‹እኛም አላህን በምድር ውስጥ ፈጽሞ የማናቅተው፤ ሸሽተንም ፈጽሞ የማናመልጠው መኾናችንን አረጋገጥን፡፡",
-     "en": "And we have become certain that we will never cause failure to Allah upon earth, nor can we escape Him by flight",
-     "tr": "Wanna thananna an lan nuʿjiza Allaha fee alardi walan nuʿjizahu haraban"
+     "en": "And we have become certain that we will never cause failure to Allah upon earth, nor can we escape Him by flight"
     },
     {
      "s": 72,
      "a": 13,
      "ar": "وَأَنَّا لَمَّا سَمِعۡنَا ٱلۡهُدَىٰٓ ءَامَنَّا بِهِۦۖ فَمَن يُؤۡمِنۢ بِرَبِّهِۦ فَلَا يَخَافُ بَخۡسٗا وَلَا رَهَقٗا ١٣",
      "am": "‹እኛም መሪውን በሰማን ጊዜ በርሱ አመንን፡፡ በጌታውም የሚያምን ሰው መግጎደልንም መጭጨመርንም አይፈራም፡፡",
-     "en": "And when we heard the guidance, we believed in it. And whoever believes in his Lord will not fear deprivation or burden",
-     "tr": "Waanna lamma samiʿna alhuda amanna bihi faman yumin birabbihi fala yakhafu bakhsan wala rahaqan"
+     "en": "And when we heard the guidance, we believed in it. And whoever believes in his Lord will not fear deprivation or burden"
     },
     {
      "s": 72,
      "a": 14,
      "ar": "وَأَنَّا مِنَّا ٱلۡمُسۡلِمُونَ وَمِنَّا ٱلۡقَٰسِطُونَۖ فَمَنۡ أَسۡلَمَ فَأُوْلَٰٓئِكَ تَحَرَّوۡاْ رَشَدٗا ١٤",
      "am": "«እኛም ከእኛ ውስጥ ሙስሊሞች አልሉ፡፡ ከእኛም ውስጥ በዳዮች አልሉ፡፡ የሰለሙም ሰዎች እነዚያ ቅንን መንገድ መረጡ፡፡»",
-     "en": "And among us are Muslims [in submission to Allah], and among us are the unjust. And whoever has become Muslim - those have sought out the right course",
-     "tr": "Waanna minna almuslimoona waminna alqasitoona faman aslama faolaika taharraw rashadan"
+     "en": "And among us are Muslims [in submission to Allah], and among us are the unjust. And whoever has become Muslim - those have sought out the right course"
     },
     {
      "s": 72,
      "a": 15,
      "ar": "وَأَمَّا ٱلۡقَٰسِطُونَ فَكَانُواْ لِجَهَنَّمَ حَطَبٗا ١٥",
      "am": "በዳዮቹማ ለገሀነም ማገዶ ኾኑ፡፡",
-     "en": "But as for the unjust, they will be, for Hell, firewood",
-     "tr": "Waama alqasitoona fakanoo lijahannama hataban"
+     "en": "But as for the unjust, they will be, for Hell, firewood"
     },
     {
      "s": 72,
      "a": 16,
      "ar": "وَأَلَّوِ ٱسۡتَقَٰمُواْ عَلَى ٱلطَّرِيقَةِ لَأَسۡقَيۡنَٰهُم مَّآءً غَدَقٗا ١٦",
      "am": "እነሆም በመንገዲቱ ላይ ቀጥ ባሉ ኖሮ ብዙ ዝናምን ባጠጣናቸው ነበር (ማለትም ተወረደልኝ)፡፡",
-     "en": "And [Allah revealed] that if they had remained straight on the way, We would have given them abundant provision",
-     "tr": "Waallawi istaqamoo ʿala alttareeqati laasqaynahum maan ghadaqan"
+     "en": "And [Allah revealed] that if they had remained straight on the way, We would have given them abundant provision"
     },
     {
      "s": 72,
      "a": 17,
      "ar": "لِّنَفۡتِنَهُمۡ فِيهِۚ وَمَن يُعۡرِضۡ عَن ذِكۡرِ رَبِّهِۦ يَسۡلُكۡهُ عَذَابٗا صَعَدٗا ١٧",
      "am": "በእርሱ ልንሞክራቸው (ባጠጣናቸው ነበር)፡፡ ከጌታውም ማስታወሻ የሚያፈገፍግ ሰው አስቸጋሪን ቅጣት ያገባዋል፡፡",
-     "en": "So We might test them therein. And whoever turns away from the remembrance of his Lord He will put into arduous punishment",
-     "tr": "Linaftinahum feehi waman yuʿrid ʿan thikri rabbihi yaslukhu ʿathaban saʿadan"
+     "en": "So We might test them therein. And whoever turns away from the remembrance of his Lord He will put into arduous punishment"
     },
     {
      "s": 72,
      "a": 18,
      "ar": "وَأَنَّ ٱلۡمَسَٰجِدَ لِلَّهِ فَلَا تَدۡعُواْ مَعَ ٱللَّهِ أَحَدٗا ١٨",
      "am": "እነሆ መስጊዶችም የአላህ ብቻ ናቸው፡፡ (በውስጣቸው) ከአላህ ጋር አንድንም አትገዙ (ማለትም)፡፡",
-     "en": "And [He revealed] that the masjids are for Allah, so do not invoke with Allah anyone",
-     "tr": "Waanna almasajida lillahi fala tadʿoo maʿa Allahi ahadan"
+     "en": "And [He revealed] that the masjids are for Allah, so do not invoke with Allah anyone"
     },
     {
      "s": 72,
      "a": 19,
      "ar": "وَأَنَّهُۥ لَمَّا قَامَ عَبۡدُ ٱللَّهِ يَدۡعُوهُ كَادُواْ يَكُونُونَ عَلَيۡهِ لِبَدٗا ١٩",
      "am": "እነሆም የአላህ ባሪያ (ሙሐመድ አላህን) የሚጠራው ኾኖ በተነሳ ጊዜ (ጋኔኖች) በእርሱ ላይ ድርብርቦች ሊኾኑ ቀረቡ (ማለትም)፡፡",
-     "en": "And that when the Servant of Allah stood up supplicating Him, they almost became about him a compacted mass",
-     "tr": "Waannahu lamma qama ʿabdu Allahi yadʿoohu kadoo yakoonoona ʿalayhi libadan"
+     "en": "And that when the Servant of Allah stood up supplicating Him, they almost became about him a compacted mass"
     },
     {
      "s": 72,
      "a": 20,
      "ar": "قُلۡ إِنَّمَآ أَدۡعُواْ رَبِّي وَلَآ أُشۡرِكُ بِهِۦٓ أَحَدٗا ٢٠",
      "am": "«እኔ የምግገዛው ጌታየን ብቻ ነው፡፡ በእርሱም አንድንም አላጋራም» በል፡፡",
-     "en": "Say, [O Muhammad], \"I only invoke my Lord and do not associate with Him anyone",
-     "tr": "Qul innama adʿoo rabbee wala oshriku bihi ahadan"
+     "en": "Say, [O Muhammad], \"I only invoke my Lord and do not associate with Him anyone"
     },
     {
      "s": 72,
      "a": 21,
      "ar": "قُلۡ إِنِّي لَآ أَمۡلِكُ لَكُمۡ ضَرّٗا وَلَا رَشَدٗا ٢١",
      "am": "«እኔ ለእናንተ ጉዳትንም ቀጥታንም አልችልም» በላቸው፡፡",
-     "en": "Say, \"Indeed, I do not possess for you [the power of] harm or right direction",
-     "tr": "Qul innee la amliku lakum darran wala rashadan"
+     "en": "Say, \"Indeed, I do not possess for you [the power of] harm or right direction"
     },
     {
      "s": 72,
      "a": 22,
      "ar": "قُلۡ إِنِّي لَن يُجِيرَنِي مِنَ ٱللَّهِ أَحَدٞ وَلَنۡ أَجِدَ مِن دُونِهِۦ مُلۡتَحَدًا ٢٢",
      "am": "«እኔ ከአላህ (ቅጣት) አንድም አያድነኝም፡፡ ከእርሱም ሌላ መጠጊያን አላገኝም» በላቸው፡፡",
-     "en": "Say, \"Indeed, there will never protect me from Allah anyone [if I should disobey], nor will I find in other than Him a refuge",
-     "tr": "Qul innee lan yujeeranee mina Allahi ahadun walan ajida min doonihi multahadan"
+     "en": "Say, \"Indeed, there will never protect me from Allah anyone [if I should disobey], nor will I find in other than Him a refuge"
     },
     {
      "s": 72,
      "a": 23,
      "ar": "إِلَّا بَلَٰغٗا مِّنَ ٱللَّهِ وَرِسَٰلَٰتِهِۦۚ وَمَن يَعۡصِ ٱللَّهَ وَرَسُولَهُۥ فَإِنَّ لَهُۥ نَارَ جَهَنَّمَ خَٰلِدِينَ فِيهَآ أَبَدًا ٢٣",
      "am": "«ከአላህ የኾነ ማድረስን መልክቶቹንም በስተቀር (አልችልም)፡፡ አላህንና መልክተኛውንም የሚያምጽ ሰው ለእርሱ የገሀነም እሳት አልለው፡፡ በውስጧ ዘላለም ዘውታሪዎች ሲኾኑ፡፡»",
-     "en": "But [I have for you] only notification from Allah, and His messages.\" And whoever disobeys Allah and His Messenger - then indeed, for him is the fire of Hell; they will abide therein forever",
-     "tr": "Illa balaghan mina Allahi warisalatihi waman yaʿsi Allaha warasoolahu fainna lahu nara jahannama khalideena feeha abadan"
+     "en": "But [I have for you] only notification from Allah, and His messages.\" And whoever disobeys Allah and His Messenger - then indeed, for him is the fire of Hell; they will abide therein forever"
     },
     {
      "s": 72,
      "a": 24,
      "ar": "حَتَّىٰٓ إِذَا رَأَوۡاْ مَا يُوعَدُونَ فَسَيَعۡلَمُونَ مَنۡ أَضۡعَفُ نَاصِرٗا وَأَقَلُّ عَدَدٗا ٢٤",
      "am": "የሚስፈራሩበትንም ባዩ ጊዜ ረዳቱ ደካማ፣ ቁጥሩም አነስተኛ የኾነው ማን እንደኾነ በእርግጥ ያውቃሉ፡፡",
-     "en": "[The disbelievers continue] until, when they see that which they are promised, then they will know who is weaker in helpers and less in number",
-     "tr": "Hatta itha raaw ma yooʿadoona fasayaʿlamoona man adʿafu nasiran waaqallu ʿadadan"
+     "en": "[The disbelievers continue] until, when they see that which they are promised, then they will know who is weaker in helpers and less in number"
     },
     {
      "s": 72,
      "a": 25,
      "ar": "قُلۡ إِنۡ أَدۡرِيٓ أَقَرِيبٞ مَّا تُوعَدُونَ أَمۡ يَجۡعَلُ لَهُۥ رَبِّيٓ أَمَدًا ٢٥",
      "am": "«የምትስፈራሩበት ነገር ቅርብ ወይም ጌታየ ለእርሱ የተወሰነ ጊዜን የሚያደርግለት (ሩቅ) መኾኑን አላውቅም» በላቸው፡፡",
-     "en": "Say, \"I do not know if what you are promised is near or if my Lord will grant for it a [long] period",
-     "tr": "Qul in adree aqareebun ma tooʿadoona am yajʿalu lahu rabbee amadan"
+     "en": "Say, \"I do not know if what you are promised is near or if my Lord will grant for it a [long] period"
     },
     {
      "s": 72,
      "a": 26,
      "ar": "عَٰلِمُ ٱلۡغَيۡبِ فَلَا يُظۡهِرُ عَلَىٰ غَيۡبِهِۦٓ أَحَدًا ٢٦",
      "am": "«(እርሱ) ሩቁን ምስጢር ዐዋቂ ነው፡፡ በምስጢሩም ላይ አንድንም አያሳውቅም፡፡»",
-     "en": "[He is] Knower of the unseen, and He does not disclose His [knowledge of the] unseen to anyone",
-     "tr": "ʿalimu alghaybi fala yuthhiru ʿala ghaybihi ahadan"
+     "en": "[He is] Knower of the unseen, and He does not disclose His [knowledge of the] unseen to anyone"
     },
     {
      "s": 72,
      "a": 27,
      "ar": "إِلَّا مَنِ ٱرۡتَضَىٰ مِن رَّسُولٖ فَإِنَّهُۥ يَسۡلُكُ مِنۢ بَيۡنِ يَدَيۡهِ وَمِنۡ خَلۡفِهِۦ رَصَدٗا ٢٧",
      "am": "ከመልክተኛ ለወደደው ቢኾን እንጅ (ለሌላ አይገልጽም)፡፡ እርሱም ከስተፊቱም ከስተኋላውም ጠባቂዎችን ያደርግለታል፡፡",
-     "en": "Except whom He has approved of messengers, and indeed, He sends before each messenger and behind him observers",
-     "tr": "Illa mani irtada min rasoolin fainnahu yasluku min bayni yadayhi wamin khalfihi rasadan"
+     "en": "Except whom He has approved of messengers, and indeed, He sends before each messenger and behind him observers"
     },
     {
      "s": 72,
      "a": 28,
      "ar": "لِّيَعۡلَمَ أَن قَدۡ أَبۡلَغُواْ رِسَٰلَٰتِ رَبِّهِمۡ وَأَحَاطَ بِمَا لَدَيۡهِمۡ وَأَحۡصَىٰ كُلَّ شَيۡءٍ عَدَدَۢا ٢٨",
      "am": "እነርሱ ዘንድ ባለው ነገር ዕውቀቱ የከበበና ነገሩንም ሁሉ በቁጥር ያጠቃለለ ሲኾን የጌታቸውን መልክቶች ያደረሱ መኾናቸውን ያውቅ ዘንድ (ጠባቂ ያደርጋል)፡፡",
-     "en": "That he may know that they have conveyed the messages of their Lord; and He has encompassed whatever is with them and has enumerated all things in number",
-     "tr": "Liyaʿlama an qad ablaghoo risalati rabbihim waahata bima ladayhim waahsa kulla shayin ʿadadan"
+     "en": "That he may know that they have conveyed the messages of their Lord; and He has encompassed whatever is with them and has enumerated all things in number"
     }
    ]
   },
@@ -777,32 +694,28 @@
      "a": 21,
      "ar": "لَوۡ أَنزَلۡنَا هَٰذَا ٱلۡقُرۡءَانَ عَلَىٰ جَبَلٖ لَّرَأَيۡتَهُۥ خَٰشِعٗا مُّتَصَدِّعٗا مِّنۡ خَشۡيَةِ ٱللَّهِۚ وَتِلۡكَ ٱلۡأَمۡثَٰلُ نَضۡرِبُهَا لِلنَّاسِ لَعَلَّهُمۡ يَتَفَكَّرُونَ ٢١",
      "am": "ይህንን ቁርኣን በተራራ ላይ ባወረድነው ኖሮ ከአላህ ፍራቻ (የተነሳ) ተዋራጅ ተሰንጣቂ ኾኖ ባየኸው ነበር፡፡ ይህችንም ምሳሌ ይገመግሙ ዘንድ ለሰዎች እንገልፃለን፡፡",
-     "en": "If We had sent down this Qur'an upon a mountain, you would have seen it humbled and coming apart from fear of Allah. And these examples We present to the people that perhaps they will give thought",
-     "tr": "Law anzalna hatha alqurana ʿala jabalin laraaytahu khashiʿan mutasaddiʿan min khashyati Allahi watilka alamthalu nadribuha lilnnasi laʿallahum yatafakkaroona"
+     "en": "If We had sent down this Qur'an upon a mountain, you would have seen it humbled and coming apart from fear of Allah. And these examples We present to the people that perhaps they will give thought"
     },
     {
      "s": 59,
      "a": 22,
      "ar": "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ ٢٢",
      "am": "እርሱ አላህ ነው፤ ያ ከእርሱ በቀር ሌላ አምላክ የሌለ፣ ሩቁንና ቅርቡን ዐዋቂ የኾነ ነው፡፡ እርሱ እጅግ በጣም ርኅሩህ በጣም አዛኝ ነው፡፡",
-     "en": "He is Allah, other than whom there is no deity, Knower of the unseen and the witnessed. He is the Entirely Merciful, the Especially Merciful",
-     "tr": "Huwa Allahu allathee la ilaha illa huwa ʿalimu alghaybi waalshshahadati huwa alrrahmanu alrraheemu"
+     "en": "He is Allah, other than whom there is no deity, Knower of the unseen and the witnessed. He is the Entirely Merciful, the Especially Merciful"
     },
     {
      "s": 59,
      "a": 23,
      "ar": "هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ ٢٣",
      "am": "እርሱ አላህ ነው፡፡ ያ ከእርሱ በቀር ሌላ አምላክ የሌለ፣ ንጉሡ ከጉድለት ሁሉ የጠራው፣ የሰላም ባለቤቱ፣ ጸጥታን ሰጪው፣ ባሮቹን ጠባቂው፣ አሸናፊው፣ ኀያሉ፣ ኩሩው ነው፡፡ አላህ ከሚያጋሩት ሁሉ ጠራ፡፡",
-     "en": "He is Allah, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Bestower of Faith, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allah above whatever they associate with Him",
-     "tr": "Huwa Allahu allathee la ilaha illa huwa almaliku alquddoosu alssalamu almuminu almuhayminu alʿazeezu aljabbaru almutakabbiru subhana Allahi ʿamma yushrikoona"
+     "en": "He is Allah, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Bestower of Faith, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allah above whatever they associate with Him"
     },
     {
      "s": 59,
      "a": 24,
      "ar": "هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ ٢٤",
      "am": "እርሱ አላህ ፈጣሪው (ከኢምንት) አስገኚው፣ ቅርጽን አሳማሪው ነው፡፡ ለእርሱ መልካሞች ስሞች አልሉት፡፡ በሰማያትና በምድርም ያለው ሁሉ ለእርሱ ያሞግሳል፡፡ እርሱም",
-     "en": "He is Allah, the Creator, the Inventor, the Fashioner; to Him belong the best names. Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise",
-     "tr": "Huwa Allahu alkhaliqu albario almusawwiru lahu alasmao alhusna yusabbihu lahu ma fee alssamawati waalardi wahuwa alʿazeezu alhakeemu"
+     "en": "He is Allah, the Creator, the Inventor, the Fashioner; to Him belong the best names. Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise"
     }
    ]
   },
@@ -818,16 +731,14 @@
      "a": 51,
      "ar": "وَإِن يَكَادُ ٱلَّذِينَ كَفَرُواْ لَيُزۡلِقُونَكَ بِأَبۡصَٰرِهِمۡ لَمَّا سَمِعُواْ ٱلذِّكۡرَ وَيَقُولُونَ إِنَّهُۥ لَمَجۡنُونٞ ٥١",
      "am": "እነሆ እነዚያም የካዱት ሰዎች ቁርኣኑን በሰሙ ጊዜ በዓይኖቻቸው ሊጥሉህ (ሊያጠፉህ) ይቀርባሉ፡፡ «እርሱም በእርግጥ ዕብድ ነው» ይላሉ፡፡",
-     "en": "And indeed, those who disbelieve would almost make you slip with their eyes when they hear the message, and they say, \"Indeed, he is mad",
-     "tr": "Wain yakadu allatheena kafaroo layuzliqoonaka biabsarihim lamma samiʿoo alththikra wayaqooloona innahu lamajnoonun"
+     "en": "And indeed, those who disbelieve would almost make you slip with their eyes when they hear the message, and they say, \"Indeed, he is mad"
     },
     {
      "s": 68,
      "a": 52,
      "ar": "وَمَا هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ ٥٢",
      "am": "ግን እርሱ (ቁርኣን) ለዓለማት መገሰጫ እንጂ ሌላ አይደለም፡፡",
-     "en": "But it is not except a reminder to the worlds",
-     "tr": "Wama huwa illa thikrun lilʿalameena"
+     "en": "But it is not except a reminder to the worlds"
     }
    ]
   },
@@ -843,8 +754,7 @@
      "a": 39,
      "ar": "وَلَوۡلَآ إِذۡ دَخَلۡتَ جَنَّتَكَ قُلۡتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِۚ إِن تَرَنِ أَنَا۠ أَقَلَّ مِنكَ مَالٗا وَوَلَدٗا ٣٩",
      "am": "«አትክልትህንም በገባህ ጊዜ አላህ የሻው ይኾናል፤ በአላህ ቢኾን እንጂ ኀይል የለም፤ አትልም ኖሯልን እኔን በገንዘብም በልጅም ካንተ በጣም ያነስኩ ሆኜ ብታየኝ፡፡",
-     "en": "And why did you, when you entered your garden, not say, 'What Allah willed [has occurred]; there is no power except in Allah '? Although you see me less than you in wealth and children",
-     "tr": "Walawla ith dakhalta jannataka qulta ma shaa Allahu la quwwata illa biAllahi in tarani ana aqalla minka malan wawaladan"
+     "en": "And why did you, when you entered your garden, not say, 'What Allah willed [has occurred]; there is no power except in Allah '? Although you see me less than you in wealth and children"
     }
    ]
   },
@@ -860,8 +770,7 @@
      "a": 1,
      "ar": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ١",
      "am": "በአላህ ስም እጅግ በጣም ሩኅሩህ በጣም አዛኝ በኾነው፡፡",
-     "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful",
-     "tr": "Bismi Allahi alrrahmani alrraheemi"
+     "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful"
     }
    ]
   },
@@ -877,40 +786,35 @@
      "a": 1,
      "ar": "الٓمٓ ١",
      "am": "አ.ለ.መ",
-     "en": "Alif, Lam, Meem",
-     "tr": "Aliflammeem"
+     "en": "Alif, Lam, Meem"
     },
     {
      "s": 2,
      "a": 2,
      "ar": "ذَٰلِكَ ٱلۡكِتَٰبُ لَا رَيۡبَۛ فِيهِۛ هُدٗى لِّلۡمُتَّقِينَ ٢",
      "am": "ይህ መጽሐፍ (ከአላህ ለመኾኑ) ጥርጥር የለበትም፤ ለፈራህያን መሪ ነው፡፡",
-     "en": "This is the Book about which there is no doubt, a guidance for those conscious of Allah",
-     "tr": "Thalika alkitabu la rayba feehi hudan lilmuttaqeena"
+     "en": "This is the Book about which there is no doubt, a guidance for those conscious of Allah"
     },
     {
      "s": 2,
      "a": 3,
      "ar": "ٱلَّذِينَ يُؤۡمِنُونَ بِٱلۡغَيۡبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ ٣",
      "am": "ለነዚያ በሩቁ ነገር የሚያምኑ ሶላትንም ደንቡን ጠብቀው የሚሰግዱ ከሰጠናቸውም ሲሳይ የሚቸሩ ለኾኑት፤",
-     "en": "Who believe in the unseen, establish prayer, and spend out of what We have provided for them",
-     "tr": "Allatheena yuminoona bialghaybi wayuqeemoona alssalata wamimma razaqnahum yunfiqoona"
+     "en": "Who believe in the unseen, establish prayer, and spend out of what We have provided for them"
     },
     {
      "s": 2,
      "a": 4,
      "ar": "وَٱلَّذِينَ يُؤۡمِنُونَ بِمَآ أُنزِلَ إِلَيۡكَ وَمَآ أُنزِلَ مِن قَبۡلِكَ وَبِٱلۡأٓخِرَةِ هُمۡ يُوقِنُونَ ٤",
      "am": "ለእነዚያም ወደ አንተ በተወረደውና ከአንተ በፊትም በተወረደው የሚያምኑ በመጨረሻይቱም (ዓለም) እነርሱ የሚያረጋግጡ ለኾኑት (መሪ ነው)፡፡",
-     "en": "And who believe in what has been revealed to you, [O Muhammad], and what was revealed before you, and of the Hereafter they are certain [in faith]",
-     "tr": "Waallatheena yuminoona bima onzila ilayka wama onzila min qablika wabialakhirati hum yooqinoona"
+     "en": "And who believe in what has been revealed to you, [O Muhammad], and what was revealed before you, and of the Hereafter they are certain [in faith]"
     },
     {
      "s": 2,
      "a": 5,
      "ar": "أُوْلَٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ ٥",
      "am": "እነዚያ ከጌታቸው በመመራት ላይ ናቸው፤ እነዚያም እነሱ ፍላጎታቸውን ያገኙ ናቸው፡፡",
-     "en": "Those are upon [right] guidance from their Lord, and it is those who are the successful",
-     "tr": "Olaika ʿala hudan min rabbihim waolaika humu almuflihoona"
+     "en": "Those are upon [right] guidance from their Lord, and it is those who are the successful"
     }
    ]
   },
@@ -926,16 +830,14 @@
      "a": 163,
      "ar": "وَإِلَٰهُكُمۡ إِلَٰهٞ وَٰحِدٞۖ لَّآ إِلَٰهَ إِلَّا هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ ١٦٣",
      "am": "አምላካችሁም አንድ አምላክ ብቻ ነው፤ ከርሱ በቀር ሌላ አምላክ የለም፡፡ (እርሱ) እጅግ በጣም ርኅሩህ አዛኝ ነው፡፡",
-     "en": "And your god is one God. There is no deity [worthy of worship] except Him, the Entirely Merciful, the Especially Merciful",
-     "tr": "Wailahukum ilahun wahidun la ilaha illa huwa alrrahmanu alrraheemu"
+     "en": "And your god is one God. There is no deity [worthy of worship] except Him, the Entirely Merciful, the Especially Merciful"
     },
     {
      "s": 2,
      "a": 164,
      "ar": "إِنَّ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَٱخۡتِلَٰفِ ٱلَّيۡلِ وَٱلنَّهَارِ وَٱلۡفُلۡكِ ٱلَّتِي تَجۡرِي فِي ٱلۡبَحۡرِ بِمَا يَنفَعُ ٱلنَّاسَ وَمَآ أَنزَلَ ٱللَّهُ مِنَ ٱلسَّمَآءِ مِن مَّآءٖ فَأَحۡيَا بِهِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَا وَبَثَّ فِيهَا مِن كُلِّ دَآبَّةٖ وَتَصۡرِيفِ ٱلرِّيَٰحِ وَٱلسَّحَابِ ٱلۡمُسَخَّرِ بَيۡنَ ٱلسَّمَآءِ وَٱلۡأَرۡضِ لَأٓيَٰتٖ لِّقَوۡمٖ يَعۡقِلُونَ ١٦٤",
      "am": "ሰማያትንና ምድርን በመፍጠር ሌሊትንና ቀንንም በማተካካት፣ በዚያቸም ሰዎችን በሚጠቅም ነገር (ተጭና) በባህር ላይ በምትንሻለለው ታንኳ፣ አላህም ከሰማይ ባወረደው ውሃና በርሱም ምድርን ከሞተች በኋላ ሕያው በማድረጉ፣ በርሷም ውስጥ ከተንቀሳቃሽ ሁሉ በመበተኑ፣ ነፋሶችንም (በየአግጣጫው) በማገለባበጥ፣ በሰማይና በምድር መካከል በሚነዳውም ደመና ለሚያውቁ ሕዝቦች እርግጠኛ ምልክቶች አሉ፡፡",
-     "en": "Indeed, in the creation of the heavens and earth, and the alternation of the night and the day, and the [great] ships which sail through the sea with that which benefits people, and what Allah has sent down from the heavens of rain, giving life thereby to the earth after its lifelessness and dispersing therein every [kind of] moving creature, and [His] directing of the winds and the clouds controlled between the heaven and the earth are signs for a people who use reason",
-     "tr": "Inna fee khalqi alssamawati waalardi waikhtilafi allayli waalnnahari waalfulki allatee tajree fee albahri bima yanfaʿu alnnasa wama anzala Allahu mina alssamai min main faahya bihi alarda baʿda mawtiha wabaththa feeha min kulli dabbatin watasreefi alrriyahi waalssahabi almusakhkhari bayna alssamai waalardi laayatin liqawmin yaʿqiloona"
+     "en": "Indeed, in the creation of the heavens and earth, and the alternation of the night and the day, and the [great] ships which sail through the sea with that which benefits people, and what Allah has sent down from the heavens of rain, giving life thereby to the earth after its lifelessness and dispersing therein every [kind of] moving creature, and [His] directing of the winds and the clouds controlled between the heaven and the earth are signs for a people who use reason"
     }
    ]
   },
@@ -951,8 +853,7 @@
      "a": 102,
      "ar": "وَٱتَّبَعُواْ مَا تَتۡلُواْ ٱلشَّيَٰطِينُ عَلَىٰ مُلۡكِ سُلَيۡمَٰنَۖ وَمَا كَفَرَ سُلَيۡمَٰنُ وَلَٰكِنَّ ٱلشَّيَٰطِينَ كَفَرُواْ يُعَلِّمُونَ ٱلنَّاسَ ٱلسِّحۡرَ وَمَآ أُنزِلَ عَلَى ٱلۡمَلَكَيۡنِ بِبَابِلَ هَٰرُوتَ وَمَٰرُوتَۚ وَمَا يُعَلِّمَانِ مِنۡ أَحَدٍ حَتَّىٰ يَقُولَآ إِنَّمَا نَحۡنُ فِتۡنَةٞ فَلَا تَكۡفُرۡۖ فَيَتَعَلَّمُونَ مِنۡهُمَا مَا يُفَرِّقُونَ بِهِۦ بَيۡنَ ٱلۡمَرۡءِ وَزَوۡجِهِۦۚ وَمَا هُم بِضَآرِّينَ بِهِۦ مِنۡ أَحَدٍ إِلَّا بِإِذۡنِ ٱللَّهِۚ وَيَتَعَلَّمُونَ مَا يَضُرُّهُمۡ وَلَا يَنفَعُهُمۡۚ وَلَقَدۡ عَلِمُواْ لَمَنِ ٱشۡتَرَىٰهُ مَا لَهُۥ فِي ٱلۡأٓخِرَةِ مِنۡ خَلَٰقٖۚ وَلَبِئۡسَ مَا شَرَوۡاْ بِهِۦٓ أَنفُسَهُمۡۚ لَوۡ كَانُواْ يَعۡلَمُونَ ١٠٢",
      "am": "ሰይጣናትም በሱለይማን (ሰሎሞን) ዘመነ መንግስት የሚያነቡትን (ድግምት) ተከተሉ፡፡ ሱለይማንም አልካደም፤ (ድግምተኛ አልነበረም)፤ ግን ሰይጣናት ሰዎችን ድግምትን የሚያስተምሩ ሲኾኑ ካዱ፡፡ ያንንም በባቢል በሁለቱ መላእክት በሃሩትና ማሩት ላይ የተወረደውን ነገር (ያስተምሩዋቸዋል)፡፡ «እኛ መፈተኛ ነንና አትካድ» እስከሚሉም ድረስ አንድንም አያስተምሩም፡፡ ከእነሱም በሰውየውና በሚስቱ መካከል በርሱ የሚለዩበትን ነገር ይማራሉ፡፡ እነርሱም በአላህ ፈቃድ ካልኾነ በርሱ አንድንም ጎጂዎች አይደሉም፡፡ የሚጎዳቸውንና የማይጠቅማቸውንም ይማራሉ፡፡ የገዛውም ሰው ለርሱ በመጨረሻይቱ አገር ምንም እድል የሌለው መኾኑን በእርግጥ ዐወቁ፡፡ ነፍሶቻቸውንም በርሱ የሸጡበት ዋጋ ከፋ! የሚያውቁ በኾኑ ኖሮ (ባልሠሩት ነበር)፡፡",
-     "en": "And they followed [instead] what the devils had recited during the reign of Solomon. It was not Solomon who disbelieved, but the devils disbelieved, teaching people magic and that which was revealed to the two angels at Babylon, Harut and Marut. But the two angels do not teach anyone unless they say, \"We are a trial, so do not disbelieve [by practicing magic].\" And [yet] they learn from them that by which they cause separation between a man and his wife. But they do not harm anyone through it except by permission of Allah. And the people learn what harms them and does not benefit them. But the Children of Israel certainly knew that whoever purchased the magic would not have in the Hereafter any share. And wretched is that for which they sold themselves, if they only knew",
-     "tr": "Waittabaʿoo ma tatloo alshshayateenu ʿala mulki sulaymana wama kafara sulaymanu walakinna alshshayateena kafaroo yuʿallimoona alnnasa alssihra wama onzila ʿala almalakayni bibabila haroota wamaroota wama yuʿallimani min ahadin hatta yaqoola innama nahnu fitnatun fala takfur fayataʿallamoona minhuma ma yufarriqoona bihi bayna almari wazawjihi wama hum bidarreena bihi min ahadin illa biithni Allahi wayataʿallamoona ma yadurruhum wala yanfaʿuhum walaqad ʿalimoo lamani ishtarahu ma lahu fee alakhirati min khalaqin walabisa ma sharaw bihi anfusahum law kanoo yaʿlamoona"
+     "en": "And they followed [instead] what the devils had recited during the reign of Solomon. It was not Solomon who disbelieved, but the devils disbelieved, teaching people magic and that which was revealed to the two angels at Babylon, Harut and Marut. But the two angels do not teach anyone unless they say, \"We are a trial, so do not disbelieve [by practicing magic].\" And [yet] they learn from them that by which they cause separation between a man and his wife. But they do not harm anyone through it except by permission of Allah. And the people learn what harms them and does not benefit them. But the Children of Israel certainly knew that whoever purchased the magic would not have in the Hereafter any share. And wretched is that for which they sold themselves, if they only knew"
     }
    ]
   },
@@ -968,8 +869,7 @@
      "a": 54,
      "ar": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ فِي سِتَّةِ أَيَّامٖ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ يُغۡشِي ٱلَّيۡلَ ٱلنَّهَارَ يَطۡلُبُهُۥ حَثِيثٗا وَٱلشَّمۡسَ وَٱلۡقَمَرَ وَٱلنُّجُومَ مُسَخَّرَٰتِۭ بِأَمۡرِهِۦٓۗ أَلَا لَهُ ٱلۡخَلۡقُ وَٱلۡأَمۡرُۗ تَبَارَكَ ٱللَّهُ رَبُّ ٱلۡعَٰلَمِينَ ٥٤",
      "am": "ጌታችሁ ያ ሰማያትንና ምድርን በስድስት ቀኖች ውስጥ የፈጠረ አላህ ነው፡፡ ከዚያም (ስልጣኑ) በዐርሹ ላይ ተደላደለ፡፡ (አላህ) ሌሊትን በቀን ፈጥኖ የሚፈልገው ሲኾን ይሸፍናል፡፡ ፀሐይንና ጨረቃንም ከዋክብትንም በትእዛዙ የተገሩ ሲኾኑ (ፈጠራቸው)፡፡ ንቁ! መፍጠርና ማዘዝ የእርሱ ብቻ ነው፡፡ የዓለማት ጌታ አላህ (ክብሩ) ላቀ፡፡",
-     "en": "Indeed, your Lord is Allah, who created the heavens and earth in six days and then established Himself above the Throne. He covers the night with the day, [another night] chasing it rapidly; and [He created] the sun, the moon, and the stars, subjected by His command. Unquestionably, His is the creation and the command; blessed is Allah, Lord of the worlds",
-     "tr": "Inna rabbakumu Allahu allathee khalaqa alssamawati waalarda fee sittati ayyamin thumma istawa ʿala alʿarshi yughshee allayla alnnahara yatlubuhu hatheethan waalshshamsa waalqamara waalnnujooma musakhkharatin biamrihi ala lahu alkhalqu waalamru tabaraka Allahu rabbu alʿalameena"
+     "en": "Indeed, your Lord is Allah, who created the heavens and earth in six days and then established Himself above the Throne. He covers the night with the day, [another night] chasing it rapidly; and [He created] the sun, the moon, and the stars, subjected by His command. Unquestionably, His is the creation and the command; blessed is Allah, Lord of the worlds"
     }
    ]
   },
@@ -985,48 +885,42 @@
      "a": 117,
      "ar": "۞ وَأَوۡحَيۡنَآ إِلَىٰ مُوسَىٰٓ أَنۡ أَلۡقِ عَصَاكَۖ فَإِذَا هِيَ تَلۡقَفُ مَا يَأۡفِكُونَ ١١٧",
      "am": "ወደ ሙሳም፡- «በትርህን ጣል» ስንል ላክን፡፡ (ጣላትም) ወዲያውኑም የሚቀጣጥፉትን (ማታለያ) ትውጣለች፡፡",
-     "en": "And We inspired to Moses, \"Throw your staff,\" and at once it devoured what they were falsifying",
-     "tr": "Waawhayna ila moosa an alqi ʿasaka faitha hiya talqafu ma yafikoona"
+     "en": "And We inspired to Moses, \"Throw your staff,\" and at once it devoured what they were falsifying"
     },
     {
      "s": 7,
      "a": 118,
      "ar": "فَوَقَعَ ٱلۡحَقُّ وَبَطَلَ مَا كَانُواْ يَعۡمَلُونَ ١١٨",
      "am": "እውነቱም ተገለጸ፡፡ ይሠሩት የነበሩትም (ድግምት) ተበላሸ፡፡",
-     "en": "So the truth was established, and abolished was what they were doing",
-     "tr": "Fawaqaʿa alhaqqu wabatala ma kanoo yaʿmaloona"
+     "en": "So the truth was established, and abolished was what they were doing"
     },
     {
      "s": 7,
      "a": 119,
      "ar": "فَغُلِبُواْ هُنَالِكَ وَٱنقَلَبُواْ صَٰغِرِينَ ١١٩",
      "am": "እዚያ ዘንድ ተሸነፉም፡፡ ወራዶችም ኾነው ተመለሱ፡፡",
-     "en": "And Pharaoh and his people were overcome right there and became debased",
-     "tr": "Faghuliboo hunalika wainqalaboo saghireena"
+     "en": "And Pharaoh and his people were overcome right there and became debased"
     },
     {
      "s": 7,
      "a": 120,
      "ar": "وَأُلۡقِيَ ٱلسَّحَرَةُ سَٰجِدِينَ ١٢٠",
      "am": "ድግምተኞቹም ሰጋጆች ኾነው ወደቁ፡፡",
-     "en": "And the magicians fell down in prostration [to Allah]",
-     "tr": "Waolqiya alssaharatu sajideena"
+     "en": "And the magicians fell down in prostration [to Allah]"
     },
     {
      "s": 7,
      "a": 121,
      "ar": "قَالُوٓاْ ءَامَنَّا بِرَبِّ ٱلۡعَٰلَمِينَ ١٢١",
      "am": "አሉ፡- «በዓለማት ጌታ አመንን፡፡»",
-     "en": "They said, \"We have believed in the Lord of the worlds",
-     "tr": "Qaloo amanna birabbi alʿalameena"
+     "en": "They said, \"We have believed in the Lord of the worlds"
     },
     {
      "s": 7,
      "a": 122,
      "ar": "رَبِّ مُوسَىٰ وَهَٰرُونَ ١٢٢",
      "am": "«በሙሳና በሃሩን ጌታ፡፡»",
-     "en": "The Lord of Moses and Aaron",
-     "tr": "Rabbi moosa waharoona"
+     "en": "The Lord of Moses and Aaron"
     }
    ]
   },
@@ -1042,32 +936,28 @@
      "a": 79,
      "ar": "وَقَالَ فِرۡعَوۡنُ ٱئۡتُونِي بِكُلِّ سَٰحِرٍ عَلِيمٖ ٧٩",
      "am": "ፈርዖንም፡- «ዐዋቂ ድግምተኛን ሁሉ አምጡልኝ» አለ፡፡",
-     "en": "And Pharaoh said, \"Bring to me every learned magician",
-     "tr": "Waqala firʿawnu itoonee bikulli sahirin ʿaleemin"
+     "en": "And Pharaoh said, \"Bring to me every learned magician"
     },
     {
      "s": 10,
      "a": 80,
      "ar": "فَلَمَّا جَآءَ ٱلسَّحَرَةُ قَالَ لَهُم مُّوسَىٰٓ أَلۡقُواْ مَآ أَنتُم مُّلۡقُونَ ٨٠",
      "am": "ድግምተኞቹም በመጡ ጊዜ ሙሳ ለእነርሱ፡- «እናንተ የምትጥሉትን ነገር ጣሉ» አላቸው፡፡",
-     "en": "So when the magicians came, Moses said to them, \"Throw down whatever you will throw",
-     "tr": "Falamma jaa alssaharatu qala lahum moosa alqoo ma antum mulqoona"
+     "en": "So when the magicians came, Moses said to them, \"Throw down whatever you will throw"
     },
     {
      "s": 10,
      "a": 81,
      "ar": "فَلَمَّآ أَلۡقَوۡاْ قَالَ مُوسَىٰ مَا جِئۡتُم بِهِ ٱلسِّحۡرُۖ إِنَّ ٱللَّهَ سَيُبۡطِلُهُۥٓ إِنَّ ٱللَّهَ لَا يُصۡلِحُ عَمَلَ ٱلۡمُفۡسِدِينَ ٨١",
      "am": "(ገመዶቻቸውን) በጣሉም ጊዜ ሙሳ አለ፡- «ያ በርሱ የመጣችሁበት ነገር ድግምት ነው፡፡ አላህ በእርግጥ ያፈርሰዋል፡፡ አላህ የአጥፊዎችን ሥራ ፈጽሞ አያበጅምና፡፡»",
-     "en": "And when they had thrown, Moses said, \"What you have brought is [only] magic. Indeed, Allah will expose its worthlessness. Indeed, Allah does not amend the work of corrupters",
-     "tr": "Falamma alqaw qala moosa ma jitum bihi alssihru inna Allaha sayubtiluhu inna Allaha la yuslihu ʿamala almufsideena"
+     "en": "And when they had thrown, Moses said, \"What you have brought is [only] magic. Indeed, Allah will expose its worthlessness. Indeed, Allah does not amend the work of corrupters"
     },
     {
      "s": 10,
      "a": 82,
      "ar": "وَيُحِقُّ ٱللَّهُ ٱلۡحَقَّ بِكَلِمَٰتِهِۦ وَلَوۡ كَرِهَ ٱلۡمُجۡرِمُونَ ٨٢",
      "am": "አላህም ከሓዲዎች ቢጠሉም እውነትን በቃላቱ ያረጋግጣል፡፡",
-     "en": "And Allah will establish the truth by His words, even if the criminals dislike it",
-     "tr": "Wayuhiqqu Allahu alhaqqa bikalimatihi walaw kariha almujrimoona"
+     "en": "And Allah will establish the truth by His words, even if the criminals dislike it"
     }
    ]
   },
@@ -1083,40 +973,35 @@
      "a": 65,
      "ar": "قَالُواْ يَٰمُوسَىٰٓ إِمَّآ أَن تُلۡقِيَ وَإِمَّآ أَن نَّكُونَ أَوَّلَ مَنۡ أَلۡقَىٰ ٦٥",
      "am": "«ሙሳ ሆይ! ወይ ትጥላለህ ወይም በመጀመሪያ የምንጥል እንኾናለን» (ምረጥ) አሉ፡፡",
-     "en": "They said, \"O Moses, either you throw or we will be the first to throw",
-     "tr": "Qaloo ya moosa imma an tulqiya waimma an nakoona awwala man alqa"
+     "en": "They said, \"O Moses, either you throw or we will be the first to throw"
     },
     {
      "s": 20,
      "a": 66,
      "ar": "قَالَ بَلۡ أَلۡقُواْۖ فَإِذَا حِبَالُهُمۡ وَعِصِيُّهُمۡ يُخَيَّلُ إِلَيۡهِ مِن سِحۡرِهِمۡ أَنَّهَا تَسۡعَىٰ ٦٦",
      "am": "«አይደለም ጣሉ» አላቸው፡፡ ወዲያውም ገመዶቻቸውና ዘንጎቻቸው ከድግምታቸው የተነሳ እነርሱ የሚሮጡ (እባቦች) ኾነው ወደርሱ ተመለሱ፡፡",
-     "en": "He said, \"Rather, you throw.\" And suddenly their ropes and staffs seemed to him from their magic that they were moving [like snakes]",
-     "tr": "Qala bal alqoo faitha hibaluhum waʿisiyyuhum yukhayyalu ilayhi min sihrihim annaha tasʿa"
+     "en": "He said, \"Rather, you throw.\" And suddenly their ropes and staffs seemed to him from their magic that they were moving [like snakes]"
     },
     {
      "s": 20,
      "a": 67,
      "ar": "فَأَوۡجَسَ فِي نَفۡسِهِۦ خِيفَةٗ مُّوسَىٰ ٦٧",
      "am": "ሙሳም በነፍሱ ውስጥ ፍርሃትን አሳደረ፡፡",
-     "en": "And he sensed within himself apprehension, did Moses",
-     "tr": "Faawjasa fee nafsihi kheefatan moosa"
+     "en": "And he sensed within himself apprehension, did Moses"
     },
     {
      "s": 20,
      "a": 68,
      "ar": "قُلۡنَا لَا تَخَفۡ إِنَّكَ أَنتَ ٱلۡأَعۡلَىٰ ٦٨",
      "am": "«አትፍራ አንተ የበላዩ አንተ ነህና» አልነው፡፡",
-     "en": "Allah said, \"Fear not. Indeed, it is you who are superior",
-     "tr": "Qulna la takhaf innaka anta alaʿla"
+     "en": "Allah said, \"Fear not. Indeed, it is you who are superior"
     },
     {
      "s": 20,
      "a": 69,
      "ar": "وَأَلۡقِ مَا فِي يَمِينِكَ تَلۡقَفۡ مَا صَنَعُوٓاْۖ إِنَّمَا صَنَعُواْ كَيۡدُ سَٰحِرٖۖ وَلَا يُفۡلِحُ ٱلسَّاحِرُ حَيۡثُ أَتَىٰ ٦٩",
      "am": "«በቀኝ እጅህ ያለቸውንም በትር ጣል፡፡ ያንን የሠሩትን ትውጣለችና፡፡ ያ የሠሩት ሁሉ የድግምተኛ ተንኮል ነውና፡፡ ድግምተኛም በመጣበት ስፍራ ሁሉ አይቀናውም» (አልን)፡፡",
-     "en": "And throw what is in your right hand; it will swallow up what they have crafted. What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is",
-     "tr": "Waalqi ma fee yameenika talqaf ma sanaʿoo innama sanaʿoo kaydu sahirin wala yuflihu alssahiru haythu ata"
+     "en": "And throw what is in your right hand; it will swallow up what they have crafted. What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is"
     }
    ]
   },
@@ -1132,32 +1017,28 @@
      "a": 115,
      "ar": "أَفَحَسِبۡتُمۡ أَنَّمَا خَلَقۡنَٰكُمۡ عَبَثٗا وَأَنَّكُمۡ إِلَيۡنَا لَا تُرۡجَعُونَ ١١٥",
      "am": "«የፈጠርናችሁ ለከንቱ መኾኑን እናንተም ወደኛ የማትመለሱ መኾናችሁን ጠረጠራችሁን» (ለከንቱ የፈጠርናችሁ መሰላችሁን)",
-     "en": "Then did you think that We created you uselessly and that to Us you would not be returned",
-     "tr": "Afahasibtum annama khalaqnakum ʿabathan waannakum ilayna la turjaʿoona"
+     "en": "Then did you think that We created you uselessly and that to Us you would not be returned"
     },
     {
      "s": 23,
      "a": 116,
      "ar": "فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۖ لَآ إِلَٰهَ إِلَّا هُوَ رَبُّ ٱلۡعَرۡشِ ٱلۡكَرِيمِ ١١٦",
      "am": "የእውነቱም ንጉስ አላህ ከፍተኛነት ተገባው፡፡ ከእርሱ ሌላ አምላክ የለም፡፡ የሚያምረው ዐርሽ ጌታ ነው፡፡",
-     "en": "So exalted is Allah, the Sovereign, the Truth; there is no deity except Him, Lord of the Noble Throne",
-     "tr": "Fataʿala Allahu almaliku alhaqqu la ilaha illa huwa rabbu alʿarshi alkareemi"
+     "en": "So exalted is Allah, the Sovereign, the Truth; there is no deity except Him, Lord of the Noble Throne"
     },
     {
      "s": 23,
      "a": 117,
      "ar": "وَمَن يَدۡعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ لَا بُرۡهَٰنَ لَهُۥ بِهِۦ فَإِنَّمَا حِسَابُهُۥ عِندَ رَبِّهِۦٓۚ إِنَّهُۥ لَا يُفۡلِحُ ٱلۡكَٰفِرُونَ ١١٧",
      "am": "ከአላህም ጋር ሌላን አምላክ ለእርሱ በእርሱ ማስረጃ የሌለውን የሚገዛ ሰው ምርመራው እጌታው ዘንድ ብቻ ነው፡፡ እነሆ ከሓዲዎች አይድኑም፡፡",
-     "en": "And whoever invokes besides Allah another deity for which he has no proof - then his account is only with his Lord. Indeed, the disbelievers will not succeed",
-     "tr": "Waman yadʿu maʿa Allahi ilahan akhara la burhana lahu bihi fainnama hisabuhu ʿinda rabbihi innahu la yuflihu alkafiroona"
+     "en": "And whoever invokes besides Allah another deity for which he has no proof - then his account is only with his Lord. Indeed, the disbelievers will not succeed"
     },
     {
      "s": 23,
      "a": 118,
      "ar": "وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ ١١٨",
      "am": "በልም «ጌታዬ ሆይ ማር፤ እዘንም፡፡ አንተም ከአዛኞች ሁሉ በላጭ ነህ፡፡»",
-     "en": "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful",
-     "tr": "Waqul rabbi ighfir wairham waanta khayru alrrahimeena"
+     "en": "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful"
     }
    ]
   },
@@ -1173,8 +1054,7 @@
      "a": 82,
      "ar": "وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارٗا ٨٢",
      "am": "ከቁርኣንም ለምእመናን መድኀኒትና እዝነት የኾነን እናወርዳለን፡፡ በዳዮችንም ከሳራን እንጂ ሌላ አይጨምርላቸውም፡፡",
-     "en": "And We send down of the Qur'an that which is healing and mercy for the believers, but it does not increase the wrongdoers except in loss",
-     "tr": "Wanunazzilu mina alqurani ma huwa shifaon warahmatun lilmumineena wala yazeedu alththalimeena illa khasaran"
+     "en": "And We send down of the Qur'an that which is healing and mercy for the believers, but it does not increase the wrongdoers except in loss"
     }
    ]
   },
@@ -1190,16 +1070,14 @@
      "a": 3,
      "ar": "ٱلَّذِي خَلَقَ سَبۡعَ سَمَٰوَٰتٖ طِبَاقٗاۖ مَّا تَرَىٰ فِي خَلۡقِ ٱلرَّحۡمَٰنِ مِن تَفَٰوُتٖۖ فَٱرۡجِعِ ٱلۡبَصَرَ هَلۡ تَرَىٰ مِن فُطُورٖ ٣",
      "am": "ያ ሰባትን ሰማያት የተነባበሩ ኾነው የፈጠረ ነው፡፡ በአልረሕማን አፈጣጠር ውስጥ ምንም መዛነፍን አታይም፡፡ ዓይንህንም መልስ፡፡ «ከስንጥቆች አንዳችን ታያለህን?»",
-     "en": "[And] who created seven heavens in layers. You do not see in the creation of the Most Merciful any inconsistency. So return [your] vision [to the sky]; do you see any breaks",
-     "tr": "Allathee khalaqa sabʿa samawatin tibaqan ma tara fee khalqi alrrahmani min tafawutin fairjiʿi albasara hal tara min futoorin"
+     "en": "[And] who created seven heavens in layers. You do not see in the creation of the Most Merciful any inconsistency. So return [your] vision [to the sky]; do you see any breaks"
     },
     {
      "s": 67,
      "a": 4,
      "ar": "ثُمَّ ٱرۡجِعِ ٱلۡبَصَرَ كَرَّتَيۡنِ يَنقَلِبۡ إِلَيۡكَ ٱلۡبَصَرُ خَاسِئٗا وَهُوَ حَسِيرٞ ٤",
      "am": "ከዚያም ብዙ ጊዜ ዓይንህን መላልስ፡፡ ዓይንህ ተዋርዶ እርሱም የደከመ ኾኖ ወዳንተ ይመለሳል፡፡",
-     "en": "Then return [your] vision twice again. [Your] vision will return to you humbled while it is fatigued",
-     "tr": "Thumma irjiʿi albasara karratayni yanqalib ilayka albasaru khasian wahuwa haseerun"
+     "en": "Then return [your] vision twice again. [Your] vision will return to you humbled while it is fatigued"
     }
    ]
   },
@@ -1215,8 +1093,7 @@
      "a": 3,
      "ar": "وَأَنَّهُۥ تَعَٰلَىٰ جَدُّ رَبِّنَا مَا ٱتَّخَذَ صَٰحِبَةٗ وَلَا وَلَدٗا ٣",
      "am": "‹እነሆም የጌታችን ክብር ላቀ፡፡ ሚስትንም ልጅንም አልያዘም፡፡›",
-     "en": "And [it teaches] that exalted is the nobleness of our Lord; He has not taken a wife or a son",
-     "tr": "Waannahu taʿala jaddu rabbina ma ittakhatha sahibatan wala waladan"
+     "en": "And [it teaches] that exalted is the nobleness of our Lord; He has not taken a wife or a son"
     }
    ]
   },
@@ -1232,16 +1109,14 @@
      "a": 190,
      "ar": "إِنَّ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَٱخۡتِلَٰفِ ٱلَّيۡلِ وَٱلنَّهَارِ لَأٓيَٰتٖ لِّأُوْلِي ٱلۡأَلۡبَٰبِ ١٩٠",
      "am": "ሰማያትንና ምድርን በመፍጠር ሌሊትና ቀንንም በመተካካት ለባለ አእምሮዎች በእርግጥ ምልክቶች አሉ፡፡",
-     "en": "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding",
-     "tr": "Inna fee khalqi alssamawati waalardi waikhtilafi allayli waalnnahari laayatin liolee alalbabi"
+     "en": "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding"
     },
     {
      "s": 3,
      "a": 191,
      "ar": "ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلٗا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ ١٩١",
      "am": "(እነርሱም) እነዚያ ቆመው፣ ተቀምጠውም፣ በጎኖቻቸው ተጋድመውም አላህን የሚያወሱ በሰማያትና በምድር አፈጣጠርም የሚያስተነትኑ፡- «ጌታችን ሆይ! ይኸን በከንቱ አልፈጠርከውም፤ ጥራት ይገባህ፤ ከእሳትም ቅጣት ጠብቀን» የሚሉ ናቸው፡፡",
-     "en": "Who remember Allah while standing or sitting or [lying] on their sides and give thought to the creation of the heavens and the earth, [saying], \"Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire",
-     "tr": "Allatheena yathkuroona Allaha qiyaman waquʿoodan waʿala junoobihim wayatafakkaroona fee khalqi alssamawati waalardi rabbana ma khalaqta hatha batilan subhanaka faqina ʿathaba alnnari"
+     "en": "Who remember Allah while standing or sitting or [lying] on their sides and give thought to the creation of the heavens and the earth, [saying], \"Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire"
     }
    ]
   },
@@ -1257,48 +1132,42 @@
      "a": 1,
      "ar": "قُلۡ يَٰٓأَيُّهَا ٱلۡكَٰفِرُونَ ١",
      "am": "በላቸው «እናንተ ከሓዲዎች ሆይ",
-     "en": "Say, \"O disbelievers",
-     "tr": "Qul ya ayyuha alkafiroona"
+     "en": "Say, \"O disbelievers"
     },
     {
      "s": 109,
      "a": 2,
      "ar": "لَآ أَعۡبُدُ مَا تَعۡبُدُونَ ٢",
      "am": "«ያንን የምትግገዙትን (ጣዖት አሁን) አልግገዛም፡፡",
-     "en": "I do not worship what you worship",
-     "tr": "La aʿbudu ma taʿbudoona"
+     "en": "I do not worship what you worship"
     },
     {
      "s": 109,
      "a": 3,
      "ar": "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ ٣",
      "am": "«እናንተም እኔ የምግገዛውን (አምላክም አሁን) ተገዢዎች አይደላችሁም፡፡",
-     "en": "Nor are you worshippers of what I worship",
-     "tr": "Wala antum ʿabidoona ma aʿbudu"
+     "en": "Nor are you worshippers of what I worship"
     },
     {
      "s": 109,
      "a": 4,
      "ar": "وَلَآ أَنَا۠ عَابِدٞ مَّا عَبَدتُّمۡ ٤",
      "am": "«እኔም ያንን የተገዛችሁትን (ወደፊት) ተገዢ አይደለሁም፡፡",
-     "en": "Nor will I be a worshipper of what you worship",
-     "tr": "Wala ana ʿabidun ma ʿabadtum"
+     "en": "Nor will I be a worshipper of what you worship"
     },
     {
      "s": 109,
      "a": 5,
      "ar": "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ ٥",
      "am": "«እናንተም እኔ የምግገዛውን (ወደፊት) ተገዢዎች አይደላችሁም፡፡",
-     "en": "Nor will you be worshippers of what I worship",
-     "tr": "Wala antum ʿabidoona ma aʿbudu"
+     "en": "Nor will you be worshippers of what I worship"
     },
     {
      "s": 109,
      "a": 6,
      "ar": "لَكُمۡ دِينُكُمۡ وَلِيَ دِينِ ٦",
      "am": "«ለእናንተ ሃይማኖታችሁ አልላችሁ፡፡ ለእኔም ሃይማኖቴ አለኝ፡፡",
-     "en": "For you is your religion, and for me is my religion",
-     "tr": "Lakum deenukum waliya deeni"
+     "en": "For you is your religion, and for me is my religion"
     }
    ]
   }

@@ -75,14 +75,13 @@ export function StepContent({ step, onAudioError }: { step: Step; onAudioError: 
           {p.ayahs.map((a) => <span key={a.a}>{a.ar} </span>)}
         </p>
       </div>
-      {(settings.translit || meaning !== 'none') && (
+      {meaning !== 'none' && (
         <ol className="space-y-3">
           {p.ayahs.map((a) => (
             <li key={a.a} className="flex gap-3">
               <span className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-[var(--line)] text-xs font-bold tabular-nums">{a.a}</span>
               <span className="space-y-0.5">
-                {settings.translit && <span className="block text-sm italic text-[var(--muted)]" dir="ltr">{a.tr}</span>}
-                {meaning !== 'none' && <span className="block leading-relaxed">{a[meaning]}</span>}
+                <span className="block leading-relaxed">{a[meaning]}</span>
               </span>
             </li>
           ))}

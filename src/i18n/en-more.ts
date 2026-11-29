@@ -23,7 +23,7 @@ export const enMore = {
   // settings
   settingsTitle: 'Settings',
   setLanguage: 'App language', setMeaning: 'Meaning shown under the Quran',
-  setTranslit: 'Transliteration', on: 'On', off: 'Off',
+  setTranslit: 'Duʿāʾ pronunciation in Latin letters', on: 'On', off: 'Off',
   setFont: 'Quran text size', setTheme: 'Appearance', themeAuto: 'Automatic', themeLight: 'Light', themeNight: 'Night',
   setAutoNext: 'Go to the next step automatically',
   setReminders: 'Daily reminder',

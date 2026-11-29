@@ -19,7 +19,7 @@ export const amMore = {
   reminderSaved: 'የማስታወሻ ፋይሉ ዝግጁ ነው። ወደ ቀን መቁጠሪያዎ ለመጨመር ይክፈቱት።',
   settingsTitle: 'ቅንብሮች',
   setLanguage: 'የመተግበሪያው ቋንቋ', setMeaning: 'ከቁርኣኑ ስር የሚታየው ትርጉም',
-  setTranslit: 'አነባበብ (በላቲን ፊደል)', on: 'አብራ', off: 'አጥፋ',
+  setTranslit: 'የዱዓ አነባበብ (በላቲን ፊደል)', on: 'አብራ', off: 'አጥፋ',
   setFont: 'የቁርኣን ጽሑፍ መጠን', setTheme: 'ገጽታ', themeAuto: 'ራስ-ሰር', themeLight: 'ብርሃን', themeNight: 'ሌሊት',
   setAutoNext: 'ወደ ቀጣዩ ደረጃ በራሱ ይሂድ',
   setReminders: 'የዕለት ማስታወሻ',

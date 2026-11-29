@@ -17,7 +17,7 @@ describe('quran.json integrity', () => {
   it('has every ayah with all four texts', () => {
     for (const p of Object.values(QURAN.passages)) {
       expect(p.ayahs.length).toBe(p.to - p.from + 1);
-      for (const a of p.ayahs) for (const f of [a.ar, a.am, a.en, a.tr]) expect(f.length).toBeGreaterThan(1);
+      for (const a of p.ayahs) for (const f of [a.ar, a.am, a.en]) expect(f.length).toBeGreaterThan(1);
     }
   });
   it('knows famous ayah counts', () => {

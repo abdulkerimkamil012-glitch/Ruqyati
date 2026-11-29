@@ -8,7 +8,6 @@ const SRC = {
   ar: 'https://raw.githubusercontent.com/thetruetruth/quran-data-kfgqpc/main/hafs/data/hafsData_v18.json',
   am: 'https://raw.githubusercontent.com/fawazahmed0/quran-api/1/editions/amh-muhammedsadiqan.json',
   en: 'https://raw.githubusercontent.com/fawazahmed0/quran-api/1/editions/eng-ummmuhammad.json',
-  tr: 'https://raw.githubusercontent.com/fawazahmed0/quran-api/1/editions/ara-quran-la.json',
 };
 
 // id: [surah, from, to]
@@ -35,10 +34,11 @@ async function load(key) {
   return json;
 }
 
-const [ar, am, en, tr] = await Promise.all(['ar', 'am', 'en', 'tr'].map(load));
+// The Quran is never written in another script (no transliteration): Arabic text + meanings only.
+const [ar, am, en] = await Promise.all(['ar', 'am', 'en'].map(load));
 const arMap = new Map(ar.map((v) => [`${v.sora}:${v.aya_no}`, v]));
 const toMap = (ed) => new Map(ed.quran.map((v) => [`${v.chapter}:${v.verse}`, v.text]));
-const amMap = toMap(am), enMap = toMap(en), trMap = toMap(tr);
+const amMap = toMap(am), enMap = toMap(en);
 
 const out = { meta: { sources: SRC, generated: new Date().toISOString().slice(0, 10) }, passages: {} };
 const hash = createHash('sha256');
@@ -47,9 +47,9 @@ for (const [id, [s, from, to]] of Object.entries(PASSAGES)) {
   for (let a = from; a <= to; a++) {
     const k = `${s}:${a}`;
     const src = arMap.get(k);
-    if (!src || !amMap.get(k) || !enMap.get(k) || !trMap.get(k)) throw new Error(`missing ${k}`);
+    if (!src || !amMap.get(k) || !enMap.get(k)) throw new Error(`missing ${k}`);
     hash.update(`${k}|${src.aya_text}\n`);
-    ayahs.push({ s, a, ar: src.aya_text, am: amMap.get(k), en: enMap.get(k), tr: trMap.get(k).replaceAll('AA', 'ʿ') });
+    ayahs.push({ s, a, ar: src.aya_text, am: amMap.get(k), en: enMap.get(k) });
   }
   out.passages[id] = { surah: s, nameAr: arMap.get(`${s}:${from}`).sora_name_ar, nameEn: arMap.get(`${s}:${from}`).sora_name_en, from, to, ayahs };
 }

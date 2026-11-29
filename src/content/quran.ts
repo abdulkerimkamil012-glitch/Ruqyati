@@ -1,6 +1,6 @@
 import data from './quran.json';
 
-export interface Ayah { s: number; a: number; ar: string; am: string; en: string; tr: string }
+export interface Ayah { s: number; a: number; ar: string; am: string; en: string }
 export interface Passage { surah: number; nameAr: string; nameEn: string; from: number; to: number; ayahs: Ayah[] }
 
 export const QURAN = data as { meta: { arabicSha256: string; generated: string }; passages: Record<string, Passage> };

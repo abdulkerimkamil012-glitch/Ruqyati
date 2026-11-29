@@ -19,7 +19,7 @@ export const arMore = {
   reminderSaved: 'ملف التذكير جاهز. افتحه لإضافته إلى تقويمك.',
   settingsTitle: 'الإعدادات',
   setLanguage: 'لغة التطبيق', setMeaning: 'المعنى تحت الآيات',
-  setTranslit: 'النطق بالحروف اللاتينية', on: 'تشغيل', off: 'إيقاف',
+  setTranslit: 'نطق الأدعية بالحروف اللاتينية', on: 'تشغيل', off: 'إيقاف',
   setFont: 'حجم خط القرآن', setTheme: 'المظهر', themeAuto: 'تلقائي', themeLight: 'فاتح', themeNight: 'ليلي',
   setAutoNext: 'الانتقال التلقائي للخطوة التالية',
   setReminders: 'التذكير اليومي',
